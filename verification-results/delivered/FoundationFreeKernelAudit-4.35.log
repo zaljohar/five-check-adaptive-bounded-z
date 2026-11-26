@@ -1,0 +1,46 @@
+NineAxiomBZ.NoFoundation.flat_assignment_frame_exists_nf.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) (E : V) (n : ℕ)
+  (D : Fin (n + 1) → V) (hDE : ∀ (i : Fin (n + 1)) (x : V), B.mem x (D i) → B.mem x E) :
+  ∃ F,
+    (∀ (t : V),
+        B.mem t F.sort ↔
+          (∀ (u : V), B.mem u t → ∃ i, B.mem u (F.tagSort i)) ∧
+            ∀ (i : Fin (n + 1)), ∃! u, B.mem u (F.tagSort i) ∧ B.mem u t) ∧
+      ∀ (i : Fin (n + 1)) (t u : V), F.projectionRel i t u ↔ B.mem u t
+NineAxiomBZ.NoFoundation.bounded_envelope_with_roots_nf.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) (n : ℕ)
+  (φ : NineAxiomBZ.DeltaZero (n + 1)) (A : V) (params : Fin n → V) :
+  ∃ E,
+    (∀ (x : V), B.mem x A → B.mem x E) ∧
+      (∀ (i : Fin n), B.mem (params i) E) ∧
+        ∀ (x : V),
+          B.mem x A →
+            ((NineAxiomBZ.DeltaZero.holds B.mem φ fun i => Fin.cases x params i) ↔
+              NineAxiomBZ.DeltaZero.holdsIn B.mem E φ fun i => Fin.cases x params i)
+NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) :
+  NineAxiomBZ.BoundedSeparation B.mem
+NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B
+NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B ↔ Nonempty (NineAxiomBZ.NineAxioms B.mem)
+NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B ↔
+    NineAxiomBZ.NoFoundation.BZMinusNoFoundation B ∧ Nonempty (NineAxiomBZ.NineAxioms B.mem)
+'NineAxiomBZ.NoFoundation.flat_assignment_frame_exists_nf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NineAxiomBZ.NoFoundation.bounded_envelope_with_roots_nf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

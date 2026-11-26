@@ -1,0 +1,29 @@
+Original archive SHA-256: 6a74a5748a96a3c102ea0a3f5b3222ca58bd3c121bc4ff51614434b30a263dae
+Original files preserved byte-for-byte: 88 of 91
+Edited original files: .github/workflows/five-lock-verification.yml, verification/README.md, verification/run.sh
+Top-level Lean files, including Lake configuration, preserved: 74
+Definition agrees across challenge, original, and staged solution: HasMembers
+Definition agrees across challenge, original, and staged solution: IsUPair
+Definition agrees across challenge, original, and staged solution: NineAxioms
+Definition agrees across challenge, original, and staged solution: DeltaZero
+Definition agrees across challenge, original, and staged solution: DeltaZero.holds
+Definition agrees across challenge, original, and staged solution: BoundedSeparation
+Definition agrees across challenge, original, and staged solution: BackgroundNoFoundation
+Definition agrees across challenge, original, and staged solution: BZMinusNoFoundation
+Definition agrees across challenge, original, and staged solution: BoundedZermeloCore
+Theorem statement agrees across challenge, original, and staged solution: bounded_separation_from_nine_no_foundation
+Theorem statement agrees across challenge, original, and staged solution: nine_axioms_imply_bounded_zermelo_no_foundation
+Theorem statement agrees across challenge, original, and staged solution: bounded_zermelo_iff_nine_no_foundation
+Theorem statement agrees across challenge, original, and staged solution: bounded_zermelo_iff_bzminus_plus_nine_no_foundation
+Lean 4.20 axiom audit NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation: Classical.choice, Quot.sound, propext
+Lean 4.20 axiom audit NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation: Classical.choice, Quot.sound, propext
+Lean 4.20 axiom audit NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation: Classical.choice, Quot.sound, propext
+Lean 4.20 axiom audit NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation: Classical.choice, Quot.sound, propext
+Lean 4.35 axiom audit NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation: Classical.choice, Quot.sound, propext
+Lean 4.35 axiom audit NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation: Classical.choice, Quot.sound, propext
+Lean 4.35 axiom audit NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation: Classical.choice, Quot.sound, propext
+Lean 4.35 axiom audit NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation: Classical.choice, Quot.sound, propext
+FiveLockChallenge contains all four target theorems.
+FiveLockChallenge export axioms: Classical.choice, Quot.sound, propext, sorryAx
+FoundationFreeEquivalenceCandidate contains all four target theorems.
+FoundationFreeEquivalenceCandidate export axioms: Classical.choice, Quot.sound, propext

@@ -1,0 +1,617 @@
+Evidence directory: /workspace/work/bounded_zermelo-five-lock/verification-results/run.WxYgfNke
+Running compatibility
+patching file BoundedSeparationFinalDraft.lean
+patching file BoundedZermeloReverse.lean
+patching file DepthBound.lean
+patching file FoundationFreeEquivalenceCandidate.lean
+patching file FoundationFreeReverse.lean
+patching file lakefile.lean
+Running install
+info: toolchain 'leanprover/lean4:v4.35.0' is already installed
+Running version
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Running resolve
+info: mathlib: materializing new dependency
+info: mathlib: fetching revision '56a005855ea17e0b0958f73ec801ae140b0a1679' from https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision '56a005855ea17e0b0958f73ec801ae140b0a1679'
+info: plausible: materializing new dependency
+info: plausible: fetching revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24' from https://github.com/leanprover-community/plausible
+info: plausible: checking out revision 'dfa4f38190d07c37e315953e08b90fe2d95b3c24'
+info: LeanSearchClient: materializing new dependency
+info: LeanSearchClient: fetching revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372' from https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision 'd6b4c7be5be75ec4917c873ac50c756dc1436372'
+info: importGraph: materializing new dependency
+info: importGraph: fetching revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93' from https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93'
+info: proofwidgets: materializing new dependency
+info: proofwidgets: fetching revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04' from https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision 'df72b022e558978a1c50264cfc4d7fec86fa8e04'
+info: aesop: materializing new dependency
+info: aesop: fetching revision '4a174c490d8707121c4a9290800489f105d85e07' from https://github.com/leanprover-community/aesop
+info: aesop: checking out revision '4a174c490d8707121c4a9290800489f105d85e07'
+info: Qq: materializing new dependency
+info: Qq: fetching revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8' from https://github.com/leanprover-community/quote4
+info: Qq: checking out revision 'dce0ad79c486cb1fb504af04f953c3466b0c6db8'
+info: batteries: materializing new dependency
+info: batteries: fetching revision '66e469188fe07963e5cf666c7d4433f45b8131c5' from https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '66e469188fe07963e5cf666c7d4433f45b8131c5'
+info: Cli: materializing new dependency
+info: Cli: fetching revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8' from https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision 'c24fe6078c630e89b489bffe59b3e20ac30d12c8'
+Running cache
+✔ [3/12] Built Cache.Cli (845ms)
+✔ [4/12] Built Cache.Lean (893ms)
+✔ [6/42] Built Cache.Cli:c.o (853ms)
+✔ [7/42] Built Cache.Env (1.4s)
+✔ [8/42] Built Cache.Lean:c.o (671ms)
+✔ [9/42] Built Cache.Env:c.o (680ms)
+✔ [10/42] Built Cache.Infra (992ms)
+✔ [11/42] Built Batteries.Tactic.OpenPrivate (4.2s)
+✔ [12/42] Built Cache.Infra:c.o (1.1s)
+✔ [13/42] Built Cache.Location (2.6s)
+✔ [14/42] Built Cache.Location:c.o (995ms)
+✔ [15/42] Built Cache.IO (5.0s)
+✔ [16/42] Built Batteries.Tactic.OpenPrivate:c.o (5.3s)
+✔ [17/42] Built Cache.Hashing (1.9s)
+✔ [18/42] Built Cache.Hashing:c.o (1.0s)
+✔ [19/42] Built Cache.IO:c.o (6.0s)
+✔ [20/42] Built Cache.Requests (6.4s)
+✔ [21/42] Built Cache.Marker (1.2s)
+✔ [22/42] Built Cache.Marker:c.o (384ms)
+✔ [23/42] Built Cache.Upload.Rclone (877ms)
+✔ [24/42] Built Cache.Upload.Curl (1.6s)
+✔ [25/42] Built Cache.Upload.Rclone:c.o (697ms)
+✔ [26/42] Built Cache.Upload.Curl:c.o (953ms)
+✔ [27/42] Built Cache.Query (2.8s)
+✔ [28/42] Built Cache.Upload.S3 (2.1s)
+✔ [29/42] Built Cache.Upload.Azure (2.5s)
+✔ [30/42] Built Cache.Query:c.o (1.6s)
+✔ [31/42] Built Cache.Upload.Azure:c.o (532ms)
+✔ [32/42] Built Cache.Upload.S3:c.o (1.7s)
+✔ [33/42] Built Cache.Warning (2.0s)
+✔ [34/42] Built Cache.Upload.Defs (1.7s)
+✔ [35/42] Built Cache.Upload.Defs:c.o (523ms)
+✔ [36/42] Built Cache.Warning:c.o (1.1s)
+✔ [37/42] Built Cache.Upload (988ms)
+✔ [38/42] Built Cache.Requests:c.o (12s)
+✔ [39/42] Built Cache.Upload:c.o (360ms)
+✔ [40/42] Built Cache.Main (3.4s)
+✔ [41/42] Built Cache.Main:c.o (2.8s)
+✔ [42/42] Built cache:exe (5.6s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 653 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/653 = 0%, 24 KB/s][KDownloaded: 24 file(s) [attempted 24/653 = 3%, 354 KB/s][KDownloaded: 42 file(s) [attempted 42/653 = 6%, 54 KB/s][KDownloaded: 58 file(s) [attempted 58/653 = 8%, 1057 KB/s][KDownloaded: 74 file(s) [attempted 74/653 = 11%, 95 KB/s][KDownloaded: 98 file(s) [attempted 98/653 = 15%, 58 KB/s][KDownloaded: 139 file(s) [attempted 139/653 = 21%, 419 KB/s][KDownloaded: 159 file(s) [attempted 159/653 = 24%, 1175 KB/s][KDownloaded: 177 file(s) [attempted 177/653 = 27%, 230 KB/s][KDownloaded: 215 file(s) [attempted 215/653 = 32%, 220 KB/s][KDownloaded: 226 file(s) [attempted 226/653 = 34%, 172 KB/s][KDownloaded: 253 file(s) [attempted 253/653 = 38%, 41 KB/s][KDownloaded: 269 file(s) [attempted 269/653 = 41%, 386 KB/s][KDownloaded: 287 file(s) [attempted 287/653 = 43%, 90 KB/s][KDownloaded: 311 file(s) [attempted 311/653 = 47%, 536 KB/s][KDownloaded: 334 file(s) [attempted 334/653 = 51%, 611 KB/s][KDownloaded: 350 file(s) [attempted 350/653 = 53%, 47 KB/s][KDownloaded: 363 file(s) [attempted 363/653 = 55%, 166 KB/s][KDownloaded: 383 file(s) [attempted 383/653 = 58%, 320 KB/s][KDownloaded: 419 file(s) [attempted 419/653 = 64%, 236 KB/s][KDownloaded: 430 file(s) [attempted 430/653 = 65%, 315 KB/s][KDownloaded: 455 file(s) [attempted 455/653 = 69%, 395 KB/s][KDownloaded: 469 file(s) [attempted 469/653 = 71%, 40 KB/s][KDownloaded: 476 file(s) [attempted 476/653 = 72%, 64 KB/s][KDownloaded: 493 file(s) [attempted 493/653 = 75%, 119 KB/s][KDownloaded: 520 file(s) [attempted 520/653 = 79%, 10 KB/s][KDownloaded: 531 file(s) [attempted 531/653 = 81%, 466 KB/s][KDownloaded: 538 file(s) [attempted 538/653 = 82%, 59 KB/s][KDownloaded: 554 file(s) [attempted 554/653 = 84%, 76 KB/s][KDownloaded: 572 file(s) [attempted 572/653 = 87%, 30 KB/s][KDownloaded: 608 file(s) [attempted 608/653 = 93%, 745 KB/s][KDownloaded: 619 file(s) [attempted 619/653 = 94%, 453 KB/s][KDownloaded: 635 file(s) [attempted 635/653 = 97%, 29 KB/s][KDownloaded: 653 file(s) [attempted 653/653 = 100%, 29 KB/s][K
+Still decompressing downloaded files...
+Decompressed 653 file(s)
+Already decompressed 653 file(s)
+Running build
+⚠ [669/744] Built FiveLockChallenge (6.6s)
+warning: FiveLockChallenge.lean: imports `Mathlib.Data.Fin.VecNotation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiveLockChallenge.lean:110:8: declaration uses `sorry`
+warning: FiveLockChallenge.lean:114:8: declaration uses `sorry`
+warning: FiveLockChallenge.lean:118:8: declaration uses `sorry`
+warning: FiveLockChallenge.lean:122:8: declaration uses `sorry`
+⚠ [671/744] Built NineAxiomCore (7.1s)
+warning: NineAxiomCore.lean: imports `Mathlib.Data.Fin.VecNotation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NineAxiomCore.lean: imports `Mathlib.Tactic.Tauto` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [672/744] Built RelationProjection (3.2s)
+✔ [673/744] Built TaggedRawMembership (3.0s)
+✔ [674/744] Built DeltaZeroSyntax (4.6s)
+⚠ [675/744] Built TagUniqueness (3.5s)
+warning: TagUniqueness.lean:20:24: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TagUniqueness.lean:23:22: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [676/744] Built FiniteSupport (4.5s)
+✔ [677/744] Built PrefixGraph (4.5s)
+✔ [678/744] Built FiniteFoundation (4.4s)
+✔ [679/744] Built TaggingGraph (4.8s)
+✔ [680/744] Built TypedComposition (4.4s)
+✔ [681/744] Built FoundationFreeCore (4.5s)
+✔ [682/744] Built FreshTag (3.3s)
+✔ [683/744] Built DepthBound (5.4s)
+✔ [684/744] Built DiagonalFilter (2.0s)
+✔ [685/744] Built FreshPrefixStep (4.6s)
+✔ [686/744] Built FiniteTupleCoordinateLift (3.4s)
+✔ [687/744] Built TypedRelationalImage (4.9s)
+✔ [688/744] Built TypedCompositionFiltered (4.2s)
+✔ [689/744] Built FoundationFreeDiagonal (4.2s)
+ℹ [690/744] Built FoundationFreeReverse (4.9s)
+info: FoundationFreeReverse.lean:303:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_implies_nine_axioms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [691/744] Built FoundationFreeUnorderedProduct (4.2s)
+⚠ [692/744] Built FoundationFreeInfiniteSupply (4.5s)
+warning: FoundationFreeInfiniteSupply.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [693/744] Built FreshSupportDisjoint (4.3s)
+✔ [694/744] Built AtomicTruthFromRelations (5.3s)
+✔ [695/744] Built FoundationFreeRelationProjection (3.5s)
+✔ [696/744] Built FoundationFreeOverlapSelector (4.3s)
+✔ [697/744] Built FoundationFreeFan (3.5s)
+✔ [698/744] Built FiniteTaggedDomains (3.8s)
+⚠ [699/744] Built FreshTupleDisjoint (3.6s)
+warning: FreshTupleDisjoint.lean:52:5: Variable name `hXW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hXW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [700/744] Built FoundationFreeNonPairWitness (6.5s)
+warning: FoundationFreeNonPairWitness.lean:48:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [701/744] Built FoundationFreeFreshTag (2.9s)
+✔ [702/744] Built FamilyMatchingEdges (4.3s)
+✔ [703/744] Built FoundationFreeFregeDoubleton (4.0s)
+⚠ [704/744] Built FiniteAssignmentFrame (5.5s)
+warning: FiniteAssignmentFrame.lean:68:22: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FiniteAssignmentFrame.lean:69:5: Variable name `hs'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [705/744] Built FoundationFreeFiniteEnvelope (3.9s)
+✔ [706/744] Built FamilyAtomicEdges (4.8s)
+✔ [707/744] Built FoundationFreeTaggedMatching (5.8s)
+⚠ [708/744] Built FiniteFrameDecoding (4.7s)
+warning: FiniteFrameDecoding.lean:61:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FiniteFrameDecoding.lean:90:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [709/744] Built FoundationFreeFrameInfrastructure (4.5s)
+warning: FoundationFreeFrameInfrastructure.lean:164:22: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFrameInfrastructure.lean:165:5: Variable name `hs'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [710/744] Built FiniteAtomicTruth (4.0s)
+✔ [711/744] Built FoundationFreeNoUniverseReduction (4.8s)
+✔ [712/744] Built FoundationFreeDepthBound (3.4s)
+✔ [713/744] Built FoundationFreeTypedRelationalImage (3.4s)
+✔ [714/744] Built FoundationFreeTypedCompositionFiltered (3.8s)
+✔ [715/744] Built FoundationFreeUniversalBridge (3.1s)
+✔ [716/744] Built FrameAtomicBridge (3.4s)
+⚠ [717/744] Built FiniteFrameAllAtomic (2.3s)
+warning: FiniteFrameAllAtomic.lean:44:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [718/744] Built FoundationFreeFregeOne (4.9s)
+warning: FoundationFreeFregeOne.lean:32:36: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFregeOne.lean:80:5: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFregeOne.lean:81:5: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFregeOne.lean:107:4: Unused tactic linter: `change (m t U ∧ ¬m t P2) ↔ _` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [719/744] Built FixedFrameCylindrification (3.4s)
+warning: FixedFrameCylindrification.lean: imports `Mathlib.Data.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FixedFrameCylindrification.lean: imports `Mathlib.Data.Fintype.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FixedFrameCylindrification.lean:94:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [heq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [720/744] Built FoundationFreeFlatTupleFilters (2.8s)
+✔ [721/744] Built FoundationFreeDiagonalFilter (4.2s)
+✔ [722/744] Built FoundationFreeRussellFresh (5.3s)
+✔ [723/744] Built UniformBoundedTruth (4.9s)
+✔ [724/744] Built FoundationFreeAtomicTruthFromRelations (5.3s)
+✔ [725/744] Built FoundationFreeAcyclicMarker (5.1s)
+✔ [726/744] Built FiniteFrameCoordinateImage (4.5s)
+✔ [727/744] Built FoundationFreeFiniteAssignmentFrame (8.2s)
+✔ [728/744] Built FoundationFreeTaggedTuple (4.6s)
+⚠ [729/744] Built FoundationFreeFrameDecoding (4.5s)
+warning: FoundationFreeFrameDecoding.lean:61:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeFrameDecoding.lean:90:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [730/744] Built BoundedSeparationFinalDraft (5.7s)
+warning: BoundedSeparationFinalDraft.lean:98:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:99:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:113:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:121:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:126:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:126:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:129:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:129:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:184:29: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:186:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:191:31: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:191:44: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:193:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:193:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:195:31: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:195:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:197:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:197:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [731/744] Built FoundationFreePrefixProjection (5.4s)
+✔ [732/744] Built FoundationFreeFrameMatching (4.4s)
+ℹ [733/744] Built MainProof (4.3s)
+info: MainProof.lean:25:0: 'NineAxiomBZ.nine_axioms_imply_delta_zero_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [734/744] Built FoundationFreeTaggedRawMembership (3.9s)
+✔ [735/744] Built BoundedZermeloReverse (5.1s)
+⚠ [736/744] Built FoundationFreeFrameAtomicTruth (5.8s)
+warning: FoundationFreeFrameAtomicTruth.lean:111:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+ℹ [737/744] Built EquivalenceMain (4.6s)
+info: EquivalenceMain.lean:80:0: 'NineAxiomBZ.bounded_zermelo_iff_bzminus_plus_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [738/744] Built FoundationFreeFixedFrameCylindrification (3.1s)
+warning: FoundationFreeFixedFrameCylindrification.lean: imports `Mathlib.Data.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoundationFreeFixedFrameCylindrification.lean: imports `Mathlib.Data.Fintype.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoundationFreeFixedFrameCylindrification.lean:94:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [heq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+ℹ [739/744] Built KernelAudit (4.6s)
+info: KernelAudit.lean:3:0: NineAxiomBZ.nine_axioms_imply_delta_zero_separation.{u} {V : Type u} (B : NineAxiomBZ.Background V)
+  (H : NineAxiomBZ.NineAxioms B.mem) : NineAxiomBZ.BoundedSeparation B.mem
+info: KernelAudit.lean:4:0: NineAxiomBZ.bounded_zermelo_implies_nine_axioms.{u} {V : Type u} (B : NineAxiomBZ.Background V)
+  (h : NineAxiomBZ.BoundedZermeloCore B) : NineAxiomBZ.NineAxioms B.mem
+info: KernelAudit.lean:5:0: NineAxiomBZ.nine_axioms_imply_bounded_zermelo.{u} {V : Type u} (B : NineAxiomBZ.Background V)
+  (H : NineAxiomBZ.NineAxioms B.mem) : NineAxiomBZ.BoundedZermeloCore B
+info: KernelAudit.lean:6:0: NineAxiomBZ.bounded_zermelo_iff_nine_axioms.{u} {V : Type u} (B : NineAxiomBZ.Background V) :
+  NineAxiomBZ.BoundedZermeloCore B ↔ NineAxiomBZ.HasNineAxioms B
+info: KernelAudit.lean:7:0: NineAxiomBZ.bounded_zermelo_iff_bzminus_plus_nine.{u} {V : Type u} (B : NineAxiomBZ.Background V) :
+  NineAxiomBZ.BoundedZermeloCore B ↔ NineAxiomBZ.BoundedZermeloMinus B ∧ NineAxiomBZ.HasNineAxioms B
+info: KernelAudit.lean:8:0: NineAxiomBZ.bounded_zermelo_iff_nine_with_extra.{u} {V : Type u} (B : NineAxiomBZ.Background V) (Extra : Prop) :
+  NineAxiomBZ.BoundedZermeloCore B ∧ Extra ↔ NineAxiomBZ.HasNineAxioms B ∧ Extra
+info: KernelAudit.lean:10:0: 'NineAxiomBZ.nine_axioms_imply_delta_zero_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KernelAudit.lean:11:0: 'NineAxiomBZ.bounded_zermelo_implies_nine_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KernelAudit.lean:12:0: 'NineAxiomBZ.nine_axioms_imply_bounded_zermelo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KernelAudit.lean:13:0: 'NineAxiomBZ.bounded_zermelo_iff_nine_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KernelAudit.lean:14:0: 'NineAxiomBZ.bounded_zermelo_iff_bzminus_plus_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: KernelAudit.lean:15:0: 'NineAxiomBZ.bounded_zermelo_iff_nine_with_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [740/744] Built FoundationFreeUniformBoundedTruth (3.0s)
+✔ [741/744] Built FoundationFreeFrameCoordinateImage (3.2s)
+⚠ [742/744] Built FoundationFreeEquivalenceCandidate (5.2s)
+warning: FoundationFreeEquivalenceCandidate.lean:100:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:101:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:115:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:123:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:128:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:128:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:131:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:131:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:186:29: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:188:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:193:31: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:193:44: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:195:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:195:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:197:31: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:197:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:199:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:199:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: FoundationFreeEquivalenceCandidate.lean:255:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [743/744] Built FoundationFreeKernelAudit (3.5s)
+info: FoundationFreeKernelAudit.lean:14:0: NineAxiomBZ.NoFoundation.flat_assignment_frame_exists_nf.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) (E : V) (n : ℕ)
+  (D : Fin (n + 1) → V) (hDE : ∀ (i : Fin (n + 1)) (x : V), B.mem x (D i) → B.mem x E) :
+  ∃ F,
+    (∀ (t : V),
+        B.mem t F.sort ↔
+          (∀ (u : V), B.mem u t → ∃ i, B.mem u (F.tagSort i)) ∧
+            ∀ (i : Fin (n + 1)), ∃! u, B.mem u (F.tagSort i) ∧ B.mem u t) ∧
+      ∀ (i : Fin (n + 1)) (t u : V), F.projectionRel i t u ↔ B.mem u t
+info: FoundationFreeKernelAudit.lean:15:0: NineAxiomBZ.NoFoundation.bounded_envelope_with_roots_nf.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) (n : ℕ)
+  (φ : NineAxiomBZ.DeltaZero (n + 1)) (A : V) (params : Fin n → V) :
+  ∃ E,
+    (∀ (x : V), B.mem x A → B.mem x E) ∧
+      (∀ (i : Fin n), B.mem (params i) E) ∧
+        ∀ (x : V),
+          B.mem x A →
+            ((NineAxiomBZ.DeltaZero.holds B.mem φ fun i => Fin.cases x params i) ↔
+              NineAxiomBZ.DeltaZero.holdsIn B.mem E φ fun i => Fin.cases x params i)
+info: FoundationFreeKernelAudit.lean:16:0: NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) :
+  NineAxiomBZ.BoundedSeparation B.mem
+info: FoundationFreeKernelAudit.lean:17:0: NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B
+info: FoundationFreeKernelAudit.lean:18:0: NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B ↔ Nonempty (NineAxiomBZ.NineAxioms B.mem)
+info: FoundationFreeKernelAudit.lean:19:0: NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B ↔
+    NineAxiomBZ.NoFoundation.BZMinusNoFoundation B ∧ Nonempty (NineAxiomBZ.NineAxioms B.mem)
+info: FoundationFreeKernelAudit.lean:21:0: 'NineAxiomBZ.NoFoundation.flat_assignment_frame_exists_nf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FoundationFreeKernelAudit.lean:22:0: 'NineAxiomBZ.NoFoundation.bounded_envelope_with_roots_nf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: FoundationFreeKernelAudit.lean:23:0: 'NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: FoundationFreeKernelAudit.lean:24:0: 'NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: FoundationFreeKernelAudit.lean:25:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: FoundationFreeKernelAudit.lean:26:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (744 jobs).
+Running audit
+NineAxiomBZ.NoFoundation.flat_assignment_frame_exists_nf.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) (E : V) (n : ℕ)
+  (D : Fin (n + 1) → V) (hDE : ∀ (i : Fin (n + 1)) (x : V), B.mem x (D i) → B.mem x E) :
+  ∃ F,
+    (∀ (t : V),
+        B.mem t F.sort ↔
+          (∀ (u : V), B.mem u t → ∃ i, B.mem u (F.tagSort i)) ∧
+            ∀ (i : Fin (n + 1)), ∃! u, B.mem u (F.tagSort i) ∧ B.mem u t) ∧
+      ∀ (i : Fin (n + 1)) (t u : V), F.projectionRel i t u ↔ B.mem u t
+NineAxiomBZ.NoFoundation.bounded_envelope_with_roots_nf.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) (n : ℕ)
+  (φ : NineAxiomBZ.DeltaZero (n + 1)) (A : V) (params : Fin n → V) :
+  ∃ E,
+    (∀ (x : V), B.mem x A → B.mem x E) ∧
+      (∀ (i : Fin n), B.mem (params i) E) ∧
+        ∀ (x : V),
+          B.mem x A →
+            ((NineAxiomBZ.DeltaZero.holds B.mem φ fun i => Fin.cases x params i) ↔
+              NineAxiomBZ.DeltaZero.holdsIn B.mem E φ fun i => Fin.cases x params i)
+NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) :
+  NineAxiomBZ.BoundedSeparation B.mem
+NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B
+NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B ↔ Nonempty (NineAxiomBZ.NineAxioms B.mem)
+NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B ↔
+    NineAxiomBZ.NoFoundation.BZMinusNoFoundation B ∧ Nonempty (NineAxiomBZ.NineAxioms B.mem)
+'NineAxiomBZ.NoFoundation.flat_assignment_frame_exists_nf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NineAxiomBZ.NoFoundation.bounded_envelope_with_roots_nf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Running export
+Running docker-build
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 240B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context:
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [1/2] FROM docker.io/library/ubuntu:24.04@sha256:562111b88caa79c71391c0c4d3c2114a7d5c35915c20561fd893cb1e07929e6b
+#4 DONE 0.0s
+
+#5 [2/2] RUN apt-get update && apt-get install -y --no-install-recommends bubblewrap git && rm -rf /var/lib/apt/lists/*
+#5 CACHED
+
+#6 exporting to image
+#6 exporting layers done
+#6 writing image sha256:a31557deb449baa91a56c3d24eed5c697f7071d7cddb6f3f5fde28588da6c050 done
+#6 naming to docker.io/library/bz-checker-runtime done
+#6 DONE 0.0s
+Running checks
+COMMAND comparator lake comparator --config=/input/comparator.json --paranoid --challenge-from-export=/input/FiveLockChallenge.export --solution-from-export=/input/FoundationFreeEquivalenceCandidate.export --inadvisably-no-sandbox
+WARNING: Sandbox disabled, this run is not trustworthy.
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+checked 2931 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 2934 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 2934 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+
+EXIT comparator 0
+COMMAND leanchecker-paranoid leanchecker-paranoid --from-export /input/FoundationFreeEquivalenceCandidate.export
+Lean default kernel accepts the solution
+
+EXIT leanchecker-paranoid 0
+COMMAND con-leche con-leche /input/FoundationFreeEquivalenceCandidate.export
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: accepted 2934 declarations (--verified)
+
+EXIT con-leche 0
+COMMAND con-ron con-ron /input/FoundationFreeEquivalenceCandidate.export
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 2934 declarations (--verified)
+
+EXIT con-ron 0
+COMMAND nanoda nanoda_bin nanoda.json
+
+EXIT nanoda 0
+COMMAND lean4lean lean4lean --import /input/FoundationFreeEquivalenceCandidate.export
+checked 2931 declarations
+
+EXIT lean4lean 0
+VERIFIED. Comparator and all bundled kernels accepted all four endpoints.

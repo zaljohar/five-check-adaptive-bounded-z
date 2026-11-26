@@ -1,0 +1,46 @@
+✔ [1/12] Built Cache.Cli (783ms)
+✔ [5/42] Built Cache.Lean (946ms)
+✔ [6/42] Built Cache.Cli:c.o (587ms)
+✔ [7/42] Built Cache.Env (997ms)
+✔ [8/42] Built Cache.Lean:c.o (509ms)
+✔ [9/42] Built Cache.Env:c.o (387ms)
+✔ [10/42] Built Cache.Infra (872ms)
+✔ [11/42] Built Cache.Infra:c.o (585ms)
+✔ [12/42] Built Batteries.Tactic.OpenPrivate (2.8s)
+✔ [13/42] Built Cache.Location (1.1s)
+✔ [14/42] Built Cache.Location:c.o (803ms)
+✔ [15/42] Built Cache.IO (2.7s)
+✔ [16/42] Built Batteries.Tactic.OpenPrivate:c.o (2.9s)
+✔ [17/42] Built Cache.Hashing (1.0s)
+✔ [18/42] Built Cache.Hashing:c.o (2.3s)
+✔ [19/42] Built Cache.IO:c.o (6.2s)
+✔ [20/42] Built Cache.Requests (5.1s)
+✔ [21/42] Built Cache.Marker (964ms)
+✔ [22/42] Built Cache.Marker:c.o (338ms)
+✔ [23/42] Built Cache.Upload.Curl (1.1s)
+✔ [24/42] Built Cache.Upload.Rclone (1.3s)
+✔ [25/42] Built Cache.Query (977ms)
+✔ [26/42] Built Cache.Upload.Curl:c.o (580ms)
+✔ [27/42] Built Cache.Query:c.o (394ms)
+✔ [28/42] Built Cache.Upload.Rclone:c.o (545ms)
+✔ [29/42] Built Cache.Upload.Azure (577ms)
+✔ [30/42] Built Cache.Upload.S3 (1.0s)
+✔ [31/42] Built Cache.Upload.Azure:c.o (346ms)
+✔ [32/42] Built Cache.Warning (1.1s)
+✔ [33/42] Built Cache.Requests:c.o (5.4s)
+✔ [34/42] Built Cache.Upload.S3:c.o (597ms)
+✔ [35/42] Built Cache.Warning:c.o (472ms)
+✔ [36/42] Built Cache.Upload.Defs (530ms)
+✔ [37/42] Built Cache.Upload.Defs:c.o (190ms)
+✔ [38/42] Built Cache.Upload (377ms)
+✔ [39/42] Built Cache.Upload:c.o (110ms)
+✔ [40/42] Built Cache.Main (895ms)
+✔ [41/42] Built Cache.Main:c.o (864ms)
+✔ [42/42] Built cache:exe (951ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Attempting to download 653 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Downloaded: 1 file(s) [attempted 1/653 = 0%, 157 KB/s][KDownloaded: 27 file(s) [attempted 27/653 = 4%, 105 KB/s][KDownloaded: 45 file(s) [attempted 45/653 = 6%, 103 KB/s][KDownloaded: 58 file(s) [attempted 58/653 = 8%, 1019 KB/s][KDownloaded: 79 file(s) [attempted 79/653 = 12%, 701 KB/s][KDownloaded: 99 file(s) [attempted 99/653 = 15%, 75 KB/s][KDownloaded: 117 file(s) [attempted 117/653 = 17%, 664 KB/s][KDownloaded: 138 file(s) [attempted 138/653 = 21%, 401 KB/s][KDownloaded: 161 file(s) [attempted 161/653 = 24%, 29 KB/s][KDownloaded: 176 file(s) [attempted 176/653 = 26%, 95 KB/s][KDownloaded: 183 file(s) [attempted 183/653 = 28%, 66 KB/s][KDownloaded: 215 file(s) [attempted 215/653 = 32%, 178 KB/s][KDownloaded: 229 file(s) [attempted 229/653 = 35%, 320 KB/s][KDownloaded: 256 file(s) [attempted 256/653 = 39%, 207 KB/s][KDownloaded: 265 file(s) [attempted 265/653 = 40%, 503 KB/s][KDownloaded: 290 file(s) [attempted 290/653 = 44%, 130 KB/s][KDownloaded: 331 file(s) [attempted 331/653 = 50%, 1237 KB/s][KDownloaded: 347 file(s) [attempted 347/653 = 53%, 785 KB/s][KDownloaded: 367 file(s) [attempted 367/653 = 56%, 323 KB/s][KDownloaded: 383 file(s) [attempted 383/653 = 58%, 230 KB/s][KDownloaded: 394 file(s) [attempted 394/653 = 60%, 915 KB/s][KDownloaded: 419 file(s) [attempted 419/653 = 64%, 231 KB/s][KDownloaded: 435 file(s) [attempted 435/653 = 66%, 140 KB/s][KDownloaded: 456 file(s) [attempted 456/653 = 69%, 888 KB/s][KDownloaded: 474 file(s) [attempted 474/653 = 72%, 371 KB/s][KDownloaded: 490 file(s) [attempted 490/653 = 75%, 151 KB/s][KDownloaded: 508 file(s) [attempted 508/653 = 77%, 24 KB/s][KDownloaded: 528 file(s) [attempted 528/653 = 80%, 406 KB/s][KDownloaded: 546 file(s) [attempted 546/653 = 83%, 209 KB/s][KDownloaded: 562 file(s) [attempted 562/653 = 86%, 1326 KB/s][KDownloaded: 578 file(s) [attempted 578/653 = 88%, 423 KB/s][KDownloaded: 592 file(s) [attempted 592/653 = 90%, 136 KB/s][KDownloaded: 603 file(s) [attempted 603/653 = 92%, 18 KB/s][KDownloaded: 628 file(s) [attempted 628/653 = 96%, 21 KB/s][KDownloaded: 651 file(s) [attempted 651/653 = 99%, 114 KB/s][KDownloaded: 653 file(s) [attempted 653/653 = 100%, 114 KB/s][K
+Still decompressing downloaded files...
+Decompressed 653 file(s)
+Already decompressed 653 file(s)

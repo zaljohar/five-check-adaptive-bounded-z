@@ -1,0 +1,340 @@
+⚠ [590/596] Replayed NineAxiomCore
+warning: NineAxiomCore.lean: imports `Mathlib.Data.Fin.VecNotation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NineAxiomCore.lean: imports `Mathlib.Tactic.Tauto` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [592/614] Built FiniteFoundation (4.5s)
+✔ [593/614] Built TypedCompositionFiltered (5.0s)
+✔ [594/614] Built TaggingGraph (4.0s)
+⚠ [595/614] Built TagUniqueness (2.9s)
+warning: TagUniqueness.lean:20:24: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: TagUniqueness.lean:23:22: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [597/614] Built PrefixGraph (3.4s)
+✔ [598/614] Built FiniteTupleCoordinateLift (4.1s)
+✔ [599/614] Built TaggedRawMembership (2.1s)
+✔ [600/614] Built FreshTag (4.3s)
+✔ [673/698] Built DiagonalFilter (4.4s)
+✔ [676/698] Built FreshPrefixStep (4.7s)
+✔ [677/698] Built RelationProjection (4.6s)
+✔ [678/700] Built DepthBound (5.2s)
+✔ [679/700] Built FreshSupportDisjoint (2.5s)
+✔ [681/700] Built AtomicTruthFromRelations (6.3s)
+✔ [683/742] Built TypedRelationalImage (3.2s)
+⚠ [689/742] Built FreshTupleDisjoint (3.2s)
+warning: FreshTupleDisjoint.lean:52:5: Variable name `hXW` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hXW
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [694/742] Built FiniteTaggedDomains (7.2s)
+⚠ [697/742] Replayed FoundationFreeInfiniteSupply
+warning: FoundationFreeInfiniteSupply.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [698/742] Replayed FoundationFreeNonPairWitness
+warning: FoundationFreeNonPairWitness.lean:48:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [703/742] Replayed FoundationFreeFrameInfrastructure
+warning: FoundationFreeFrameInfrastructure.lean:164:22: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFrameInfrastructure.lean:165:5: Variable name `hs'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+ℹ [705/742] Built FoundationFreeReverse (7.0s)
+info: FoundationFreeReverse.lean:303:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_implies_nine_axioms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [706/742] Built FiniteAssignmentFrame (5.9s)
+warning: FiniteAssignmentFrame.lean:68:22: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FiniteAssignmentFrame.lean:69:5: Variable name `hs'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [709/742] Built FamilyMatchingEdges (4.4s)
+⚠ [710/742] Replayed FoundationFreeFregeOne
+warning: FoundationFreeFregeOne.lean:32:36: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFregeOne.lean:80:5: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFregeOne.lean:81:5: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFregeOne.lean:107:4: Unused tactic linter: `change (m t U ∧ ¬m t P2) ↔ _` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [711/742] Built FiniteFrameDecoding (3.8s)
+warning: FiniteFrameDecoding.lean:61:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FiniteFrameDecoding.lean:90:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [717/742] Built FoundationFreeDepthBound (4.3s)
+⚠ [718/742] Replayed FoundationFreeFrameDecoding
+warning: FoundationFreeFrameDecoding.lean:61:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeFrameDecoding.lean:90:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [720/742] Built FamilyAtomicEdges (5.2s)
+✔ [721/742] Built FoundationFreeAcyclicMarker (4.6s)
+✔ [722/742] Built FoundationFreeTaggedRawMembership (5.9s)
+⚠ [723/742] Replayed FoundationFreeFrameAtomicTruth
+warning: FoundationFreeFrameAtomicTruth.lean:111:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [724/742] Built FiniteAtomicTruth (6.3s)
+✔ [725/742] Built FoundationFreeTaggedTuple (5.4s)
+⚠ [726/742] Built FoundationFreeFixedFrameCylindrification (3.8s)
+warning: FoundationFreeFixedFrameCylindrification.lean: imports `Mathlib.Data.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoundationFreeFixedFrameCylindrification.lean: imports `Mathlib.Data.Fintype.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoundationFreeFixedFrameCylindrification.lean:94:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [heq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [727/742] Built FrameAtomicBridge (4.9s)
+✔ [728/742] Built FoundationFreeUniformBoundedTruth (4.9s)
+✔ [729/742] Built FoundationFreePrefixProjection (5.2s)
+⚠ [730/742] Built FiniteFrameAllAtomic (3.3s)
+warning: FiniteFrameAllAtomic.lean:44:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [731/742] Built FoundationFreeFrameCoordinateImage (3.2s)
+⚠ [732/742] Built FixedFrameCylindrification (4.3s)
+warning: FixedFrameCylindrification.lean: imports `Mathlib.Data.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FixedFrameCylindrification.lean: imports `Mathlib.Data.Fintype.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FixedFrameCylindrification.lean:94:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [heq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✖ [733/742] Building FoundationFreeEquivalenceCandidate (5.1s)
+trace: .> LEAN_PATH=/workspace/work/five/.lake/packages/Cli/.lake/build/lib/lean:/workspace/work/five/.lake/packages/batteries/.lake/build/lib/lean:/workspace/work/five/.lake/packages/Qq/.lake/build/lib/lean:/workspace/work/five/.lake/packages/aesop/.lake/build/lib/lean:/workspace/work/five/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/work/five/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/work/five/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/work/five/.lake/packages/plausible/.lake/build/lib/lean:/workspace/work/five/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/work/five/.lake/build/lib/lean /workspace/work/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /workspace/work/five/FoundationFreeEquivalenceCandidate.lean -o /workspace/work/five/.lake/build/lib/lean/FoundationFreeEquivalenceCandidate.olean -i /workspace/work/five/.lake/build/lib/lean/FoundationFreeEquivalenceCandidate.ilean -c /workspace/work/five/.lake/build/ir/FoundationFreeEquivalenceCandidate.c --setup /workspace/work/five/.lake/build/ir/FoundationFreeEquivalenceCandidate.setup.json --json
+error: FoundationFreeEquivalenceCandidate.lean:47:10: Type mismatch: After simplification, term
+  hA x hxA
+ has type
+  B.mem x seed
+but is expected to have type
+  Reachable B.mem seed 0 x
+error: FoundationFreeEquivalenceCandidate.lean:48:19: Type mismatch: After simplification, term
+  hp j
+ has type
+  B.mem (params j) seed
+but is expected to have type
+  Reachable B.mem seed 0 (params j)
+warning: FoundationFreeEquivalenceCandidate.lean:100:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:101:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:115:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:123:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:128:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:128:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:131:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:131:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:186:29: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:188:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:193:31: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:193:44: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:195:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:195:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:197:31: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:197:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:199:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: FoundationFreeEquivalenceCandidate.lean:199:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+info: FoundationFreeEquivalenceCandidate.lean:255:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+✔ [735/742] Built UniformBoundedTruth (3.5s)
+✔ [736/742] Built FiniteFrameCoordinateImage (3.3s)
+✖ [737/742] Building BoundedSeparationFinalDraft (4.6s)
+trace: .> LEAN_PATH=/workspace/work/five/.lake/packages/Cli/.lake/build/lib/lean:/workspace/work/five/.lake/packages/batteries/.lake/build/lib/lean:/workspace/work/five/.lake/packages/Qq/.lake/build/lib/lean:/workspace/work/five/.lake/packages/aesop/.lake/build/lib/lean:/workspace/work/five/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/work/five/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/work/five/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/work/five/.lake/packages/plausible/.lake/build/lib/lean:/workspace/work/five/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/work/five/.lake/build/lib/lean /workspace/work/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /workspace/work/five/BoundedSeparationFinalDraft.lean -o /workspace/work/five/.lake/build/lib/lean/BoundedSeparationFinalDraft.olean -i /workspace/work/five/.lake/build/lib/lean/BoundedSeparationFinalDraft.ilean -c /workspace/work/five/.lake/build/ir/BoundedSeparationFinalDraft.c --setup /workspace/work/five/.lake/build/ir/BoundedSeparationFinalDraft.setup.json --json
+error: BoundedSeparationFinalDraft.lean:45:10: Type mismatch: After simplification, term
+  hA x hxA
+ has type
+  B.mem x seed
+but is expected to have type
+  Reachable B.mem seed 0 x
+error: BoundedSeparationFinalDraft.lean:46:19: Type mismatch: After simplification, term
+  hp j
+ has type
+  B.mem (params j) seed
+but is expected to have type
+  Reachable B.mem seed 0 (params j)
+warning: BoundedSeparationFinalDraft.lean:98:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:99:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:113:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:121:39: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:126:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:126:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:129:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:129:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:184:29: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:186:24: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:191:31: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:191:44: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:193:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:193:38: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: BoundedSeparationFinalDraft.lean:195:31: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:195:44: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:197:25: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵n̵e̵g̵d̲i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: BoundedSeparationFinalDraft.lean:197:38: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+Some required targets logged failures:
+- FoundationFreeEquivalenceCandidate
+- BoundedSeparationFinalDraft
+error: build failed

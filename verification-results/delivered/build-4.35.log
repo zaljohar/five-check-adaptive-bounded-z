@@ -1,0 +1,144 @@
+⚠ [669/708] Built FiveLockChallenge (1.8s)
+warning: FiveLockChallenge.lean: imports `Mathlib.Data.Fin.VecNotation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FiveLockChallenge.lean:110:8: declaration uses `sorry`
+warning: FiveLockChallenge.lean:114:8: declaration uses `sorry`
+warning: FiveLockChallenge.lean:118:8: declaration uses `sorry`
+warning: FiveLockChallenge.lean:122:8: declaration uses `sorry`
+⚠ [671/708] Built NineAxiomCore (1.0s)
+warning: NineAxiomCore.lean: imports `Mathlib.Data.Fin.VecNotation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: NineAxiomCore.lean: imports `Mathlib.Tactic.Tauto` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✔ [672/708] Built FiniteSupport (2.4s)
+✔ [673/708] Built TypedComposition (2.8s)
+✔ [674/708] Built DeltaZeroSyntax (3.4s)
+✔ [675/708] Built FoundationFreeCore (2.1s)
+✖ [676/708] Building DepthBound (2.7s)
+trace: .> LEAN_PATH=/workspace/work/five/.lake/packages/Cli/.lake/build/lib/lean:/workspace/work/five/.lake/packages/batteries/.lake/build/lib/lean:/workspace/work/five/.lake/packages/Qq/.lake/build/lib/lean:/workspace/work/five/.lake/packages/aesop/.lake/build/lib/lean:/workspace/work/five/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/work/five/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/work/five/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/work/five/.lake/packages/plausible/.lake/build/lib/lean:/workspace/work/five/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/work/five/.lake/build/lib/lean /workspace/work/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /workspace/work/five/DepthBound.lean -o /workspace/work/five/.lake/build/lib/lean/DepthBound.olean -i /workspace/work/five/.lake/build/lib/lean/DepthBound.ilean -c /workspace/work/five/.lake/build/ir/DepthBound.c --setup /workspace/work/five/.lake/build/ir/DepthBound.setup.json --json
+error: DepthBound.lean:132:8: Type mismatch: After simplification, term
+  hx
+ has type
+  @Reachable V m seed (k + (ψ.boundDepth + 1)) x
+but is expected to have type
+  @Reachable V m seed (k + (bex i ψ).boundDepth) x
+error: DepthBound.lean:222:10: Type mismatch: After simplification, term
+  hA x hxA
+ has type
+  B.mem x seed
+but is expected to have type
+  Reachable B.mem seed 0 x
+error: DepthBound.lean:223:19: Type mismatch: After simplification, term
+  hp j
+ has type
+  B.mem (params j) seed
+but is expected to have type
+  Reachable B.mem seed 0 (params j)
+✔ [677/708] Built FoundationFreeDiagonal (2.7s)
+⚠ [678/708] Built FoundationFreeInfiniteSupply (3.5s)
+warning: FoundationFreeInfiniteSupply.lean: imports `Mathlib.Data.Fintype.EquivFin` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+✖ [679/708] Building FoundationFreeReverse (4.5s)
+trace: .> LEAN_PATH=/workspace/work/five/.lake/packages/Cli/.lake/build/lib/lean:/workspace/work/five/.lake/packages/batteries/.lake/build/lib/lean:/workspace/work/five/.lake/packages/Qq/.lake/build/lib/lean:/workspace/work/five/.lake/packages/aesop/.lake/build/lib/lean:/workspace/work/five/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/work/five/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/work/five/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/work/five/.lake/packages/plausible/.lake/build/lib/lean:/workspace/work/five/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/work/five/.lake/build/lib/lean /workspace/work/elan/toolchains/leanprover--lean4---v4.35.0/bin/lean /workspace/work/five/FoundationFreeReverse.lean -o /workspace/work/five/.lake/build/lib/lean/FoundationFreeReverse.olean -i /workspace/work/five/.lake/build/lib/lean/FoundationFreeReverse.ilean -c /workspace/work/five/.lake/build/ir/FoundationFreeReverse.c --setup /workspace/work/five/.lake/build/ir/FoundationFreeReverse.setup.json --json
+error: FoundationFreeReverse.lean:220:4: Type mismatch: After simplification, term
+  hs x
+ has type
+  Iff (B.mem x s) (B.mem x a ∧ ¬B.mem x (Fin.cases x ![b] 1))
+but is expected to have type
+  Iff (B.mem x s) (B.mem x a ∧ ¬B.mem x b)
+error: FoundationFreeReverse.lean:226:4: Type mismatch: After simplification, term
+  hs x
+ has type
+  Iff (B.mem x s) (B.mem x a ∧ B.mem x (Fin.cases x ![b] 1))
+but is expected to have type
+  Iff (B.mem x s) (B.mem x a ∧ B.mem x b)
+info: FoundationFreeReverse.lean:301:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_implies_nine_axioms' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+✔ [680/708] Built FoundationFreeUnorderedProduct (2.9s)
+⚠ [681/708] Built FoundationFreeNonPairWitness (4.0s)
+warning: FoundationFreeNonPairWitness.lean:48:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [682/708] Built FoundationFreeRelationProjection (2.6s)
+✔ [683/708] Built FoundationFreeOverlapSelector (3.8s)
+✔ [684/708] Built FoundationFreeFregeDoubleton (2.7s)
+✔ [685/708] Built FoundationFreeFan (3.5s)
+✔ [686/708] Built FoundationFreeFreshTag (1.9s)
+✔ [687/708] Built FoundationFreeFiniteEnvelope (1.9s)
+✔ [688/708] Built FoundationFreeTaggedMatching (1.9s)
+⚠ [689/708] Built FoundationFreeFrameInfrastructure (2.1s)
+warning: FoundationFreeFrameInfrastructure.lean:164:22: Variable name `hf` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hf
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFrameInfrastructure.lean:165:5: Variable name `hs'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+✔ [690/708] Built FoundationFreeNoUniverseReduction (2.2s)
+✔ [692/708] Built FoundationFreeTypedRelationalImage (3.5s)
+✔ [693/708] Built FoundationFreeUniversalBridge (3.9s)
+✔ [694/708] Built FoundationFreeTypedCompositionFiltered (4.8s)
+⚠ [695/708] Built FoundationFreeFregeOne (5.3s)
+warning: FoundationFreeFregeOne.lean:32:36: Variable name `H` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _H
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFregeOne.lean:80:5: Variable name `hb` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hb
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFregeOne.lean:81:5: Variable name `hn` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hn
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: FoundationFreeFregeOne.lean:107:4: Unused tactic linter: `change (m t U ∧ ¬m t P2) ↔ _` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [696/708] Built FoundationFreeRussellFresh (3.5s)
+✔ [697/708] Built FoundationFreeDiagonalFilter (4.0s)
+✔ [698/708] Built FoundationFreeFlatTupleFilters (4.9s)
+✔ [699/708] Built FoundationFreeAtomicTruthFromRelations (4.8s)
+✔ [700/708] Built FoundationFreeFiniteAssignmentFrame (4.9s)
+⚠ [701/708] Built FoundationFreeFrameDecoding (5.3s)
+warning: FoundationFreeFrameDecoding.lean:61:6: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: FoundationFreeFrameDecoding.lean:90:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [702/708] Built FoundationFreeFrameMatching (6.9s)
+✔ [703/708] Built FoundationFreeTaggedRawMembership (5.0s)
+⚠ [704/708] Built FoundationFreeFrameAtomicTruth (3.0s)
+warning: FoundationFreeFrameAtomicTruth.lean:111:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+⚠ [705/708] Built FoundationFreeFixedFrameCylindrification (6.8s)
+warning: FoundationFreeFixedFrameCylindrification.lean: imports `Mathlib.Data.Finset.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoundationFreeFixedFrameCylindrification.lean: imports `Mathlib.Data.Fintype.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: FoundationFreeFixedFrameCylindrification.lean:94:6: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp only [heq]
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Some required targets logged failures:
+- DepthBound
+- FoundationFreeReverse
+error: build failed

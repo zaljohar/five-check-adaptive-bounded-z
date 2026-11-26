@@ -1,0 +1,563 @@
+info: mathlib: cloning https://github.com/leanprover-community/mathlib4
+info: mathlib: checking out revision 'c211948581bde9846a99e32d97a03f0d5307c31e'
+info: plausible: cloning https://github.com/leanprover-community/plausible
+info: plausible: checking out revision '2ac43674e92a695e96caac19f4002b25434636da'
+info: LeanSearchClient: cloning https://github.com/leanprover-community/LeanSearchClient
+info: LeanSearchClient: checking out revision '6c62474116f525d2814f0157bb468bf3a4f9f120'
+info: importGraph: cloning https://github.com/leanprover-community/import-graph
+info: importGraph: checking out revision 'a11bcb5238149ae5d8a0aa5e2f8eddf8a3a9b27d'
+info: proofwidgets: cloning https://github.com/leanprover-community/ProofWidgets4
+info: proofwidgets: checking out revision '21e6a0522cd2ae6cf88e9da99a1dd010408ab306'
+info: aesop: cloning https://github.com/leanprover-community/aesop
+info: aesop: checking out revision 'ddfca7829bf8aa4083cdf9633935dddbb28b7b2a'
+info: Qq: cloning https://github.com/leanprover-community/quote4
+info: Qq: checking out revision '2865ea099ab1dd8d6fc93381d77a4ac87a85527a'
+info: batteries: cloning https://github.com/leanprover-community/batteries
+info: batteries: checking out revision '7a0d63fbf8fd350e891868a06d9927efa545ac1e'
+info: Cli: cloning https://github.com/leanprover/lean4-cli
+info: Cli: checking out revision 'f9e25dcbed001489c53bceeb1f1d50bbaf7451d4'
+✔ [2/12] Built Cache.Lean
+✔ [3/12] Built Cache.Lean:c.o
+✔ [4/12] Built Cache.IO
+✔ [5/12] Built Cache.Hashing
+✔ [6/12] Built Cache.Requests
+✔ [7/12] Built Cache.Hashing:c.o
+✔ [8/12] Built Cache.IO:c.o
+✔ [9/12] Built Cache.Main
+✔ [10/12] Built Cache.Requests:c.o
+✔ [11/12] Built Cache.Main:c.o
+✔ [12/12] Built cache
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+100 1075k  100 1075k    0     0  1741k      0 --:--:-- --:--:-- --:--:-- 1741k
+
+installing leantar 0.1.15
+Mathlib repository: leanprover-community/mathlib4
+Attempting to download 524 file(s) from leanprover-community/mathlib4 cache
+Downloaded: 0 file(s) [attempted 1/524 = 0%], 1 failedDownloaded: 0 file(s) [attempted 7/524 = 1%], 7 failedDownloaded: 0 file(s) [attempted 14/524 = 2%], 14 failedDownloaded: 0 file(s) [attempted 23/524 = 4%], 23 failedDownloaded: 0 file(s) [attempted 33/524 = 6%], 33 failedDownloaded: 0 file(s) [attempted 42/524 = 8%], 42 failedDownloaded: 0 file(s) [attempted 46/524 = 8%], 46 failedDownloaded: 0 file(s) [attempted 53/524 = 10%], 53 failedDownloaded: 0 file(s) [attempted 62/524 = 11%], 62 failedDownloaded: 0 file(s) [attempted 72/524 = 13%], 72 failedDownloaded: 0 file(s) [attempted 78/524 = 14%], 78 failedDownloaded: 0 file(s) [attempted 88/524 = 16%], 88 failedDownloaded: 0 file(s) [attempted 97/524 = 18%], 97 failedDownloaded: 0 file(s) [attempted 106/524 = 20%], 106 failedThe requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned errDownloaded: 0 file(s) [attempted 117/524 = 22%], 117 failedDownloaded: 0 file(s) [attempted 124/524 = 23%], 124 failedDownloaded: 0 file(s) [attempted 133/524 = 25%], 133 failedDownloaded: 0 file(s) [attempted 145/524 = 27%], 145 failedDownloaded: 0 file(s) [attempted 156/524 = 29%], 156 failedDownloaded: 0 file(s) [attempted 166/524 = 31%], 166 failedDownloaded: 0 file(s) [attempted 175/524 = 33%], 175 failedDownloaded: 0 file(s) [attempted 179/524 = 34%], 179 failedDownloaded: 0 file(s) [attempted 193/524 = 36%], 193 failedDownloaded: 0 file(s) [attempted 202/524 = 38%], 202 failedDownloaded: 0 file(s) [attempted 211/524 = 40%], 211 failedor: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL retuDownloaded: 0 file(s) [attempted 220/524 = 41%], 220 failedDownloaded: 0 file(s) [attempted 230/524 = 43%], 230 failedDownloaded: 0 file(s) [attempted 237/524 = 45%], 237 failedDownloaded: 0 file(s) [attempted 246/524 = 46%], 246 failedDownloaded: 0 file(s) [attempted 255/524 = 48%], 255 failedDownloaded: 0 file(s) [attempted 264/524 = 50%], 264 failedDownloaded: 0 file(s) [attempted 273/524 = 52%], 273 failedDownloaded: 0 file(s) [attempted 280/524 = 53%], 280 failedDownloaded: 0 file(s) [attempted 287/524 = 54%], 287 failedDownloaded: 0 file(s) [attempted 294/524 = 56%], 294 failedDownloaded: 0 file(s) [attempted 303/524 = 57%], 303 failedDownloaded: 0 file(s) [attempted 312/524 = 59%], 312 failedDownloaded: 0 file(s) [attempted 319/524 = 60%], 319 failedrned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested Downloaded: 0 file(s) [attempted 326/524 = 62%], 326 failedDownloaded: 0 file(s) [attempted 333/524 = 63%], 333 failedDownloaded: 0 file(s) [attempted 342/524 = 65%], 342 failedDownloaded: 0 file(s) [attempted 349/524 = 66%], 349 failedDownloaded: 0 file(s) [attempted 356/524 = 67%], 356 failedDownloaded: 0 file(s) [attempted 365/524 = 69%], 365 failedDownloaded: 0 file(s) [attempted 374/524 = 71%], 374 failedDownloaded: 0 file(s) [attempted 383/524 = 73%], 383 failedDownloaded: 0 file(s) [attempted 390/524 = 74%], 390 failedDownloaded: 0 file(s) [attempted 397/524 = 75%], 397 failedDownloaded: 0 file(s) [attempted 406/524 = 77%], 406 failedDownloaded: 0 file(s) [attempted 413/524 = 78%], 413 failedDownloaded: 0 file(s) [attempted 422/524 = 80%], 422 failedDownloaded: 0 file(s) [attempted 431/524 = 82%], 431 failedURL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The reDownloaded: 0 file(s) [attempted 438/524 = 83%], 438 failedDownloaded: 0 file(s) [attempted 447/524 = 85%], 447 failedDownloaded: 0 file(s) [attempted 456/524 = 87%], 456 failedDownloaded: 0 file(s) [attempted 465/524 = 88%], 465 failedDownloaded: 0 file(s) [attempted 475/524 = 90%], 475 failedDownloaded: 0 file(s) [attempted 486/524 = 92%], 486 failedDownloaded: 0 file(s) [attempted 495/524 = 94%], 495 failedDownloaded: 0 file(s) [attempted 504/524 = 96%], 504 failedDownloaded: 0 file(s) [attempted 516/524 = 98%], 516 failedDownloaded: 0 file(s) [attempted 524/524 = 100%] (0% success), 524 failed
+quested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+The requested URL returned error: 403
+524 download(s) failed

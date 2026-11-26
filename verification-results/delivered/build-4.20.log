@@ -1,0 +1,692 @@
+✔ [5/30] Built Batteries.Tactic.Unreachable
+✔ [6/30] Built Batteries.Util.LibraryNote
+✔ [7/36] Built Mathlib.Tactic.Linter.DirectoryDependency
+✔ [9/37] Built Batteries.Tactic.Lint.Basic
+✔ [10/37] Built Batteries.Tactic.OpenPrivate
+✔ [11/37] Built Batteries.Data.NameSet
+✔ [12/38] Built Batteries.Tactic.Lint.TypeClass
+✔ [13/38] Built Mathlib.Tactic.Linter.Header
+✔ [14/38] Built Batteries.Tactic.Lint.Misc
+✔ [15/39] Built Batteries.Tactic.Lint.Simp
+✔ [16/39] Built ImportGraph.RequiredModules
+✔ [17/39] Built Mathlib.Tactic.Linter.UnusedTacticExtension
+✔ [18/39] Built Mathlib.Tactic.Linter.OldObtain
+✔ [19/39] Built Batteries.Tactic.Lint.Frontend
+✔ [20/39] Built Mathlib.Tactic.Linter.Multigoal
+✔ [21/39] Built Mathlib.Tactic.DeclarationNames
+✔ [22/39] Built Mathlib.Tactic.Linter.HashCommandLinter
+✔ [23/39] Built Mathlib.Tactic.Linter.GlobalAttributeIn
+✔ [24/39] Built Mathlib.Tactic.Linter.DocString
+✔ [25/44] Built Mathlib.Tactic.Linter.DocPrime
+✔ [26/44] Built Mathlib.Tactic.Linter.DeprecatedSyntaxLinter
+✔ [27/44] Built ImportGraph.Imports
+✔ [28/44] Built Batteries.Tactic.Lint
+✔ [29/44] Built Mathlib.Tactic.Linter.FlexibleLinter
+✔ [30/44] Built Mathlib.Tactic.Linter.UnusedTactic
+✔ [31/44] Built Batteries.CodeAction.Attr
+✔ [32/46] Built Mathlib.Tactic.MinImports
+✔ [33/47] Built Mathlib.Tactic.Linter.Lint
+✔ [34/63] Built Batteries.Util.ExtendedBinder
+✔ [35/64] Built Mathlib.Tactic.Linter.Style
+✔ [36/64] Built Batteries.CodeAction.Basic
+✔ [37/64] Built Batteries.Lean.NameMapAttribute
+✔ [38/69] Built Mathlib.Init
+✔ [39/69] Built Mathlib.Tactic.Eqns
+✔ [40/69] Built Batteries.Tactic.Init
+✔ [41/69] Built Mathlib.Data.Int.Notation
+✔ [42/69] Built Batteries.CodeAction.Deprecated
+✔ [43/69] Built Mathlib.Data.Nat.Notation
+✔ [44/69] Built Mathlib.Tactic.AdaptationNote
+✔ [45/69] Built Mathlib.Tactic.ExtendDoc
+✔ [46/69] Built Mathlib.Tactic.PPWithUniv
+✔ [47/69] Built Mathlib.Tactic.Simproc.ExistsAndEq
+✔ [48/69] Built Mathlib.Tactic.TypeStar
+✔ [49/69] Built Mathlib.Tactic.Attr.Register
+✔ [50/69] Built Mathlib.Tactic.Lemma
+✔ [51/74] Built Mathlib.Control.Combinators
+✔ [53/74] Built Mathlib.Data.Set.Defs
+✔ [54/74] Built Mathlib.Data.Int.DivMod
+✔ [55/75] Built Batteries.Tactic.Alias
+✔ [57/75] Built Mathlib.Data.Option.Defs
+✔ [58/75] Built Mathlib.Util.CompileInductive
+✔ [59/75] Built Mathlib.Tactic.Basic
+✔ [60/75] Built Mathlib.Logic.ExistsUnique
+✔ [61/75] Built Batteries.Logic
+✔ [62/75] Built Aesop.Check
+✔ [63/78] Built Mathlib.Lean.Expr.Basic
+✔ [64/78] Built Mathlib.Logic.Function.Defs
+✔ [65/78] Built Aesop.Options.Public
+✔ [66/78] Built Batteries.Tactic.Trans
+✔ [67/78] Built Mathlib.Logic.Relator
+✔ [68/80] Built Mathlib.Tactic.Core
+✔ [69/80] Built Mathlib.Logic.Nontrivial.Defs
+✔ [70/80] Built Mathlib.Logic.Nonempty
+✔ [71/80] Built Aesop.Options.Internal
+✔ [72/80] Built Aesop.Forward.PremiseIndex
+✔ [73/81] Built Aesop.Forward.SlotIndex
+✔ [74/82] Built Aesop.Options
+✔ [75/82] Built Aesop.Forward.LevelIndex
+✔ [76/84] Built Mathlib.Logic.Basic
+✔ [77/84] Built Aesop.Index.DiscrTreeConfig
+✔ [78/87] Built Aesop.Nanos
+✔ [79/90] Built Mathlib.Tactic.SplitIfs
+✔ [80/90] Built Batteries.Lean.Expr
+✔ [81/90] Built Batteries.Data.Array.Merge
+✔ [82/90] Built Batteries.Data.String.Basic
+✔ [83/90] Built Aesop.Util.UnorderedArraySet
+✔ [84/90] Built Mathlib.Order.Defs.Unbundled
+✔ [85/91] Built Aesop.RPINF.Basic
+✔ [86/99] Built Aesop.Rule.Name
+✔ [87/102] Built Batteries.Data.Array.Init.Lemmas
+✔ [88/102] Built Aesop.Util.Basic
+✔ [89/105] Built Mathlib.Logic.Function.Basic
+✔ [90/105] Built Aesop.Util.UnionFind
+✔ [91/105] Built Aesop.Percent
+✔ [92/105] Built Aesop.RuleTac.RuleTerm
+✔ [93/106] Built Batteries.Data.Array.Basic
+✔ [94/106] Built Aesop.Forward.Substitution
+✔ [95/109] Built Mathlib.Logic.IsEmpty
+✔ [96/109] Built Aesop.Tracing
+✔ [97/111] Built Aesop.RulePattern.Cache
+✔ [98/112] Built Aesop.RuleTac.FVarIdSubst
+✔ [99/112] Built Batteries.Lean.Meta.Basic
+✔ [100/114] Built Aesop.Script.CtorNames
+✔ [101/114] Built Aesop.Stats.Basic
+✔ [102/114] Built Aesop.Script.Tactic
+✔ [103/117] Built Aesop.Script.GoalWithMVars
+✔ [104/117] Built Batteries.Lean.MonadBacktrack
+✔ [105/125] Built Aesop.BaseM
+✔ [106/125] Built Batteries.Lean.Meta.SavedState
+✔ [107/125] Built Aesop.Script.TacticState
+✔ [108/127] Built Batteries.Data.List.Init.Lemmas
+✔ [109/128] Built Aesop.RPINF
+✔ [110/128] Built Aesop.Util.EqualUpToIds
+✔ [111/128] Built Aesop.ElabM
+✔ [112/129] Built Aesop.RuleTac.GoalDiff
+✔ [113/129] Built Aesop.RulePattern
+✔ [114/130] Built Aesop.RuleTac.Forward.Basic
+✔ [115/131] Built Aesop.Script.Util
+✔ [116/131] Built Aesop.Util.Tactic
+✔ [117/132] Built Batteries.Data.List.Basic
+✔ [118/132] Built Aesop.RuleTac.ElabRuleTerm
+✔ [119/136] Built Aesop.Util.Tactic.Ext
+✔ [120/136] Built Batteries.Tactic.PermuteGoals
+✔ [121/136] Built Batteries.Lean.Meta.Inaccessible
+✔ [122/137] Built Aesop.Forward.RuleInfo
+✔ [123/140] Built Aesop.Util.Tactic.Unfold
+✔ [124/140] Built Batteries.Lean.Meta.UnusedNames
+✔ [125/141] Built Batteries.Lean.Meta.Expr
+✔ [126/143] Built Batteries.Lean.PersistentHashMap
+✔ [127/144] Built Batteries.Lean.Meta.InstantiateMVars
+✔ [128/144] Built Aesop.Rule.Forward
+✔ [129/144] Built Aesop.Script.Step
+✔ [130/147] Built Batteries.Lean.PersistentHashSet
+✔ [131/147] Built Batteries.Lean.Meta.DiscrTree
+✔ [132/149] Built Aesop.Script.ScriptM
+✔ [133/149] Built Aesop.RuleSet.Name
+✔ [134/151] Built Aesop.Forward.Match.Types
+✔ [135/151] Built Aesop.RuleSet.Filter
+✔ [136/154] Built Aesop.Script.UScript
+✔ [137/155] Built Aesop.Index.Basic
+✔ [138/157] Built Aesop.Script.SpecificTactics
+✔ [139/157] Built Aesop.Script.Check
+✔ [140/157] Built Aesop.Script.SScript
+✔ [141/157] Built Aesop.RuleTac.Basic
+✔ [142/157] Built Aesop.Index.Forward
+✔ [143/157] Built Aesop.Script.OptimizeSyntax
+✔ [144/161] Built Aesop.Index.RulePattern
+✔ [145/162] Built Aesop.RuleTac.Descr
+✔ [146/163] Built Aesop.Script.UScriptToSScript
+✔ [147/165] Built Aesop.RuleTac.Apply
+✔ [148/165] Built Aesop.RuleTac.Cases
+✔ [149/165] Built Aesop.Rule.Basic
+✔ [150/166] Built Aesop.Script.StructureStatic
+✔ [151/167] Built Aesop.RuleTac.Preprocess
+✔ [152/167] Built Aesop.RuleTac.Tactic
+✔ [153/167] Built Aesop.Script.StructureDynamic
+✔ [154/167] Built Aesop.Search.Expansion.Basic
+✔ [155/168] Built Aesop.Rule
+✔ [156/168] Built Aesop.Search.Expansion.Simp
+✔ [157/171] Built Aesop.RuleSet.Member
+✔ [158/182] Built Aesop.Script.Main
+✔ [159/182] Built Aesop.Constants
+✔ [160/184] Built Batteries.Lean.HashSet
+✔ [161/185] Built Aesop.Forward.Match
+✔ [162/185] Built Aesop.Exception
+✔ [163/185] Built Aesop.Tree.UnsafeQueue
+✔ [164/185] Built Aesop.Tree.Data.ForwardRuleMatches
+✔ [165/186] Built Aesop.RuleTac.Forward
+✔ [166/195] Built Aesop.RuleTac
+✔ [167/195] Built Batteries.Tactic.SeqFocus
+✔ [168/198] Built Batteries.Control.ForInStep.Basic
+✔ [169/198] Built Aesop.Index
+✔ [170/198] Built Batteries.Classes.Order
+✔ [171/200] Built Aesop.Forward.State
+✔ [172/200] Built Aesop.RuleSet
+✔ [173/202] Built Aesop.Builder.Basic
+✔ [174/202] Built Aesop.Tree.Data
+✔ [175/202] Built Aesop.Builder.Constructors
+✔ [176/202] Built Aesop.Forward.State.ApplyGoalDiff
+✔ [177/202] Built Aesop.Forward.State.Initial
+✔ [178/203] Built Aesop.Frontend.Extension.Init
+✔ [179/205] Built Batteries.Data.BinomialHeap.Basic
+✔ [180/205] Built Aesop.Builder.Cases
+✔ [181/205] Built Aesop.Builder.NormSimp
+✔ [182/205] Built Aesop.Search.Queue.Class
+✔ [183/205] Built Aesop.Tree.Traversal
+✔ [184/205] Built Aesop.Tree.RunMetaM
+✔ [185/206] Built Aesop.Tree.TreeM
+✔ [186/208] Built Aesop.Builder.Tactic
+✔ [187/208] Built Aesop.Builder.Apply
+✔ [188/208] Built Aesop.Frontend.Extension
+✔ [189/210] Built Aesop.Builder.Forward
+✔ [190/210] Built Aesop.Tree.State
+✔ [191/210] Built Aesop.Tree.Tracing
+✔ [192/210] Built Aesop.Search.SearchM
+✔ [193/210] Built Aesop.Tree.Free
+✔ [194/210] Built Aesop.Tree.AddRapp
+✔ [195/212] Built Aesop.Tree.ExtractScript
+✔ [196/212] Built Aesop.Builder.Unfold
+✔ [197/212] Built Aesop.Tree.ExtractProof
+✔ [198/212] Built Aesop.Stats.Extension
+✔ [199/212] Built Aesop.Builder.Default
+✔ [200/215] Built Batteries.Linter.UnreachableTactic
+✔ [201/215] Built Aesop.Frontend.Basic
+✔ [202/215] Built Aesop.Search.RuleSelection
+✔ [203/217] Built Aesop.Tree.Check
+✔ [204/217] Built Aesop.Stats.Report
+✔ [205/217] Built Aesop.Tree
+✔ [206/219] Built Aesop.Frontend.RuleExpr
+✔ [207/219] Built Aesop.Search.Queue
+✔ [208/219] Built Aesop.Search.Expansion.Norm
+✔ [209/220] Built Aesop.Saturate
+✔ [210/221] Built Aesop.Frontend.Attribute
+✔ [211/221] Built Aesop.Frontend.Command
+✔ [212/222] Built Aesop.Frontend.Tactic
+✔ [213/222] Built Aesop.Frontend.Saturate
+✔ [214/222] Built Aesop.BuiltinRules.ApplyHyps
+✔ [215/223] Built Aesop.BuiltinRules.Assumption
+✔ [216/224] Built Aesop.BuiltinRules.Ext
+✔ [217/225] Built Aesop.BuiltinRules.DestructProducts
+✔ [218/229] Built Aesop.BuiltinRules.Rfl
+✔ [219/229] Built Aesop.BuiltinRules.Intros
+✔ [220/233] Built Aesop.BuiltinRules.Split
+✔ [221/234] Built Aesop.Search.Expansion
+✔ [222/234] Built Aesop.BuiltinRules.Subst
+✔ [223/234] Built Mathlib.Logic.Function.Conjugate
+✔ [224/234] Built Mathlib.Tactic.Inhabit
+✔ [225/234] Built Mathlib.Data.Prod.PProd
+✔ [226/234] Built Aesop.Search.ExpandSafePrefix
+✔ [227/241] Built Aesop.BuiltinRules
+✔ [228/241] Built Batteries.Lean.Position
+✔ [229/241] Built Mathlib.Logic.Function.Iterate
+✔ [230/245] Built Mathlib.Lean.Name
+✔ [231/245] Built Mathlib.Data.Ordering.Basic
+✔ [232/245] Built Mathlib.Order.Defs.PartialOrder
+✔ [233/249] Built Batteries.CodeAction.Misc
+✔ [234/249] Built Batteries.CodeAction
+✔ [235/249] Built Mathlib.Order.Defs.LinearOrder
+✔ [236/249] Built Mathlib.Tactic.Simps.NotationClass
+✔ [237/253] Built Mathlib.Data.Bool.Basic
+✔ [238/253] Built Mathlib.Lean.Meta
+✔ [239/254] Built Mathlib.Tactic.WithoutCDot
+✔ [240/254] Built Mathlib.Tactic.SimpRw
+✔ [241/254] Built Mathlib.Data.FunLike.Basic
+✔ [242/255] Built Mathlib.Logic.Unique
+✔ [243/256] Built Mathlib.Tactic.MkIffOfInductiveProp
+✔ [244/256] Built Mathlib.Data.FunLike.Embedding
+✔ [245/256] Built Mathlib.Lean.Elab.Term
+✔ [246/256] Built Mathlib.Tactic.Use
+✔ [247/258] Built Mathlib.Lean.PrettyPrinter.Delaborator
+✔ [248/261] Built Mathlib.Data.FunLike.Equiv
+✔ [249/261] Built Mathlib.Data.Sum.Basic
+✔ [250/261] Built Mathlib.Util.WithWeakNamespace
+✔ [251/264] Built Batteries.Lean.Syntax
+✔ [252/266] Built Mathlib.Logic.Relation
+✔ [253/266] Built Mathlib.Tactic.ScopedNS
+✔ [254/266] Built Mathlib.Tactic.Conv
+✔ [255/266] Built Mathlib.Tactic.Substs
+✔ [256/271] Built Mathlib.Tactic.Simps.Basic
+✔ [257/271] Built Mathlib.Data.Subtype
+✔ [258/272] Built Mathlib.Lean.Meta.CongrTheorems
+✔ [259/272] Built Mathlib.Data.Sigma.Basic
+✔ [260/277] Built Aesop.Search.Main
+✔ [261/277] Built Mathlib.Tactic.CongrExclamation
+✔ [262/277] Built Mathlib.Tactic.Coe
+✔ [263/277] Built Mathlib.Tactic.Push
+✔ [264/280] Built Mathlib.Util.Notation3
+✔ [265/280] Built Aesop.Main
+✔ [266/280] Built Mathlib.Tactic.Contrapose
+✔ [267/281] Built Mathlib.Tactic.Convert
+✔ [268/285] Built Mathlib.Lean.Meta.Basic
+✔ [269/285] Built Mathlib.Tactic.CC.Lemmas
+✔ [270/288] Built Mathlib.Tactic.Relation.Rfl
+✔ [271/288] Built Aesop
+✔ [272/288] Built Mathlib.Tactic.Relation.Symm
+✔ [273/288] Built Mathlib.Data.Quot
+✔ [274/288] Built Mathlib.Data.Prod.Basic
+✔ [275/288] Built Mathlib.Tactic.Lift
+✔ [276/289] Built Mathlib.Tactic.CC.Datatypes
+✔ [277/289] Built Mathlib.Data.Option.Basic
+✔ [278/290] Built Batteries.Tactic.Congr
+✔ [279/296] Built Mathlib.Data.Set.CoeSort
+✔ [280/296] Built Mathlib.Logic.Equiv.Defs
+✔ [281/296] Built Mathlib.Util.WhatsNew
+✔ [283/298] Built Mathlib.Control.EquivFunctor
+✔ [285/298] Built Mathlib.Tactic.ToExpr
+✔ [286/300] Built Mathlib.Logic.Equiv.Prod
+✔ [287/300] Built Mathlib.Tactic.CC.MkProof
+✔ [288/301] Built Qq.ForLean.ReduceEval
+✔ [289/301] Built Qq.ForLean.ToExpr
+✔ [290/301] Built Qq.Typ
+✔ [291/302] Built Mathlib.Logic.Equiv.Option
+✔ [292/303] Built Mathlib.Tactic.FBinop
+✔ [293/303] Built Mathlib.Logic.Equiv.Sum
+✔ [294/306] Built Mathlib.Data.SProd
+✔ [295/310] Built Qq.ForLean.Do
+✔ [296/312] Built Qq.SortLocalDecls
+✔ [297/312] Built Batteries.Lean.Except
+✔ [298/320] Built Batteries.Tactic.Exact
+✔ [299/322] Built Batteries.Lean.TagAttribute
+✔ [300/322] Built Batteries.Util.ProofWanted
+✔ [301/322] Built Mathlib.Tactic.Spread
+✔ [302/322] Built Batteries.Lean.AttributeExtra
+✔ [303/322] Built Batteries.Linter.UnnecessarySeqFocus
+✔ [304/322] Built Batteries.Linter
+✔ [305/326] Built Batteries.Tactic.Basic
+✔ [306/326] Built Mathlib.Tactic.GCongr.ForwardAttr
+✔ [307/327] Built Qq.Macro
+✔ [308/327] Built Mathlib.Logic.Function.ULift
+✔ [309/330] Built Mathlib.Tactic.Finiteness.Attr
+✔ [310/330] Built Qq.Delab
+✔ [311/330] Built Mathlib.Util.AssertExistsExt
+✔ [312/331] Built Qq.MetaM
+✔ [313/333] Built Mathlib.Tactic.GCongr.Core
+✔ [314/333] Built Mathlib.Util.AssertExists
+✔ [315/333] Built Mathlib.Tactic.CC.Addition
+✔ [316/334] Built Qq.Simp
+✔ [317/335] Built Qq.AssertInstancesCommute
+✔ [318/335] Built Mathlib.Tactic.GCongr.CoreAttrs
+✔ [319/335] Built Mathlib.Data.Int.Order.Basic
+✔ [320/338] Built Mathlib.Data.Nat.Init
+✔ [321/338] Built Mathlib.Data.Nat.Basic
+✔ [322/345] Built Mathlib.Tactic.CC
+✔ [323/345] Built Batteries.WF
+✔ [324/349] Built Mathlib.Util.Tactic
+✔ [325/349] Built Qq.Match
+✔ [326/352] Built Mathlib.Tactic.Monotonicity.Attr
+✔ [327/353] Built Mathlib.Tactic.CasesM
+✔ [328/353] Built Mathlib.Tactic.Choose
+✔ [329/353] Built Qq
+✔ [330/359] Built Mathlib.Tactic.ByContra
+✔ [331/359] Built Mathlib.Lean.Elab.Tactic.Basic
+✔ [332/361] Built Mathlib.Util.PPOptions
+✔ [333/366] Built Mathlib.Logic.Equiv.Basic
+✔ [334/368] Built Mathlib.Order.Notation
+✔ [335/370] Built Mathlib.Tactic.Tauto
+✔ [336/370] Built Mathlib.Logic.Embedding.Basic
+✔ [337/370] Built Mathlib.Util.Delaborators
+✔ [338/370] Built Mathlib.Data.Set.Operations
+✔ [341/374] Built Plausible.Random
+✔ [342/378] Built Mathlib.Tactic.Says
+✔ [343/381] Built Plausible.Attr
+✔ [344/381] Built Plausible.Gen
+✔ [347/385] Built Mathlib.Order.Basic
+✔ [349/385] Built Plausible.Sampleable
+✔ [350/385] Built Mathlib.Order.RelClasses
+✔ [351/385] Built Mathlib.Order.Monotone.Defs
+✔ [352/387] Built Mathlib.Order.ULift
+✔ [354/387] Built Mathlib.Order.Synonym
+✔ [356/388] Built Mathlib.Tactic.ApplyCongr
+✔ [357/389] Built Mathlib.Tactic.ApplyAt
+✔ [358/389] Built Plausible.Testable
+✔ [359/389] Built Mathlib.Order.Compare
+✔ [361/390] Built Mathlib.Tactic.ApplyWith
+✔ [362/391] Built Batteries.Tactic.HelpCmd
+✔ [363/391] Built Mathlib.Order.Max
+✔ [364/391] Built Plausible.Functions
+✔ [365/393] Built Plausible.Tactic
+✔ [366/393] Built Mathlib.Tactic.Check
+✔ [367/393] Built Mathlib.Tactic.Cases
+✔ [368/393] Built Mathlib.Tactic.ClearExclamation
+✔ [369/393] Built Plausible
+✔ [370/396] Built Mathlib.Order.BoundedOrder.Basic
+✔ [371/396] Built Mathlib.Tactic.ClearExcept
+✔ [372/398] Built Mathlib.Order.Monotone.Basic
+✔ [373/398] Built Mathlib.Tactic.Clear_
+✔ [374/398] Built Mathlib.Tactic.Constructor
+✔ [375/398] Built Mathlib.Order.GaloisConnection.Defs
+✔ [376/399] Built Mathlib.Tactic.TermCongr
+✔ [377/400] Built Mathlib.Tactic.DeprecateTo
+✔ [378/400] Built Mathlib.Tactic.DefEqTransformations
+✔ [379/401] Built Mathlib.Order.Lattice
+✔ [380/402] Built Mathlib.Tactic.ExistsI
+✔ [381/402] Built Mathlib.Tactic.ErwQuestion
+✔ [382/402] Built Mathlib.Tactic.CongrM
+✔ [383/405] Built Mathlib.Tactic.ExtractGoal
+✔ [384/406] Built Mathlib.Order.BoundedOrder.Lattice
+✔ [385/407] Built Batteries.Util.Cache
+✔ [386/407] Built Mathlib.Tactic.FailIfNoProgress
+✔ [387/408] Built Mathlib.Tactic.GuardGoalNums
+✔ [388/408] Built Mathlib.Tactic.GuardHypNums
+✔ [389/408] Built Mathlib.Tactic.HigherOrder
+✔ [390/411] Built Mathlib.Order.Disjoint
+✔ [391/411] Built Mathlib.Tactic.Find
+✔ [392/412] Built Mathlib.Order.PropInstances
+✔ [393/414] Built Mathlib.Tactic.GeneralizeProofs
+✔ [394/414] Built Batteries.Data.MLList.Basic
+✔ [395/415] Built Mathlib.Tactic.InferParam
+✔ [396/416] Built Mathlib.Util.TermReduce
+✔ [397/417] Built Batteries.Control.Nondet.Basic
+✔ [398/418] Built Mathlib.Tactic.Linter.DeprecatedModule
+✔ [399/418] Built Mathlib.Tactic.Linter.HaveLetLinter
+✔ [400/418] Built Mathlib.Tactic.Hint
+✔ [401/420] Built Mathlib.Tactic.IrreducibleDef
+✔ [402/421] Built Mathlib.Tactic.Linter.MinImports
+✔ [403/422] Built Mathlib.Tactic.Linter.PPRoundtrip
+✔ [404/423] Built Mathlib.Tactic.Linter.UpstreamableDecl
+✔ [405/424] Built Mathlib.Order.Heyting.Basic
+✔ [406/424] Built Mathlib.Tactic.NthRewrite
+✔ [407/425] Built Mathlib.Tactic.Linter
+✔ [408/425] Built Mathlib.Tactic.Observe
+✔ [409/426] Built Mathlib.Tactic.OfNat
+✔ [410/427] Built Mathlib.Tactic.RSuffices
+✔ [411/428] Built Mathlib.Tactic.Propose
+✔ [412/429] Built Mathlib.Tactic.Recover
+✔ [413/430] Built Mathlib.Tactic.Rename
+✔ [414/430] Built Mathlib.Tactic.RenameBVar
+✔ [415/432] Built Mathlib.Tactic.Set
+✔ [416/433] Built Mathlib.Tactic.SimpIntro
+✔ [417/434] Built Mathlib.Tactic.SuccessIfFailWithMsg
+✔ [418/435] Built Mathlib.Tactic.SudoSetOption
+✔ [419/436] Built Mathlib.Tactic.Subsingleton
+✔ [420/437] Built Mathlib.Tactic.SwapVar
+✔ [421/438] Built Mathlib.Tactic.ToLevel
+✔ [422/439] Built Mathlib.Order.BooleanAlgebra
+✔ [423/439] Built Mathlib.Tactic.Trace
+✔ [424/440] Built Mathlib.Tactic.TypeCheck
+✔ [425/440] Built Mathlib.Tactic.UnsetOption
+✔ [426/443] Built Mathlib.Tactic.Variable
+✔ [427/446] Built Mathlib.Data.String.Defs
+✔ [431/448] Built ProofWidgets.Compat
+✔ [432/450] Built ProofWidgets.Component.Basic
+✔ [433/453] Built ProofWidgets.Util
+✔ [434/454] Built Mathlib.Order.SymmDiff
+✔ [435/454] Built ProofWidgets.Cancellable
+✔ [436/455] Built Mathlib.Data.Set.Basic
+✔ [437/457] Built Mathlib.Tactic.Widget.SelectInsertParamsClass
+✔ [438/457] Built ProofWidgets.Component.MakeEditLink
+✔ [439/457] Built Mathlib.Data.Set.SymmDiff
+✔ [440/457] Built Mathlib.Tactic.WLOG
+✔ [441/461] Built Mathlib.Data.Set.Inclusion
+✔ [442/462] Built Mathlib.Data.Set.Disjoint
+✔ [443/462] Built Mathlib.Util.CountHeartbeats
+✔ [444/462] Built Mathlib.Util.TransImports
+✔ [445/491] Built ProofWidgets.Data.Html
+✔ [446/491] Built Mathlib.Data.Nat.Find
+✔ [447/491] Built ProofWidgets.Component.OfRpcMethod
+✔ [448/491] Built Mathlib.Tactic.Widget.SelectPanelUtils
+✔ [449/491] Built Mathlib.Order.RelIso.Basic
+✔ [450/491] Built Mathlib.Data.Set.Insert
+✔ [451/491] Built Mathlib.Tactic.Widget.Conv
+✔ [452/491] Built Mathlib.Tactic.Widget.CongrM
+✔ [453/491] Built Mathlib.Tactic.Widget.Calc
+✔ [454/495] Built Mathlib.Data.Set.Subsingleton
+✔ [455/496] Built Mathlib.Tactic.Common
+✔ [456/498] Built Batteries.Control.ForInStep.Lemmas
+✔ [457/498] Built Mathlib.Order.Hom.Basic
+✔ [458/501] Built Mathlib.Tactic.Attr.Core
+✔ [459/501] Built Batteries.Data.List.Lemmas
+✔ [460/505] Built Mathlib.Control.Functor
+✔ [461/505] Built Mathlib.Data.List.Monad
+✔ [462/505] Built Mathlib.Control.Basic
+✔ [463/505] Built Batteries.Data.List.Count
+✔ [464/508] Built Mathlib.Logic.OpClass
+✔ [465/508] Built Mathlib.Data.Set.Image
+✔ [466/511] Built Mathlib.Logic.Pairwise
+✔ [467/511] Built Mathlib.Data.List.Defs
+✔ [468/511] Built Batteries.Data.List.Pairwise
+✔ [469/511] Built Mathlib.Data.Set.Restrict
+✔ [470/520] Built Batteries.Data.List.Perm
+✔ [471/520] Built Mathlib.Data.List.Count
+✔ [472/521] Built Mathlib.Data.Set.List
+✔ [473/521] Built Mathlib.Data.List.Basic
+✔ [474/521] Built Mathlib.Data.Finset.Attr
+✔ [475/521] Built Mathlib.Data.List.Perm.Subperm
+✔ [476/523] Built Mathlib.Data.Set.Prod
+✔ [477/523] Built Mathlib.Data.List.InsertIdx
+✔ [478/523] Built Mathlib.Data.List.Lattice
+✔ [479/526] Built Mathlib.Data.List.Forall2
+✔ [480/531] Built Mathlib.Data.Multiset.Defs
+✔ [481/532] Built Mathlib.Data.List.TakeDrop
+✔ [482/532] Built Mathlib.Order.MinMax
+✔ [483/532] Built Mathlib.Data.List.Perm.Basic
+✔ [484/532] Built Mathlib.Data.List.Nodup
+✔ [485/532] Built Mathlib.Data.Set.Function
+✔ [486/537] Built Mathlib.Data.List.Perm.Lattice
+✔ [487/537] Built Mathlib.Data.Multiset.ZeroCons
+✔ [488/538] Built Mathlib.Data.List.Dedup
+✔ [489/538] Built Mathlib.Data.List.Induction
+✔ [490/539] Built Mathlib.Logic.Equiv.Set
+✔ [491/540] Built Mathlib.Data.Multiset.Count
+✔ [492/542] Built Mathlib.Data.Multiset.Basic
+✔ [493/542] Built Mathlib.Data.Set.Pairwise.Basic
+✔ [494/542] Built Mathlib.Data.List.Infix
+✔ [495/542] Built Mathlib.Order.Interval.Set.Defs
+✔ [496/547] Built Mathlib.Data.Multiset.AddSub
+✔ [497/547] Built Mathlib.Data.Finset.Defs
+✔ [498/547] Built Mathlib.Data.Fin.Basic
+✔ [499/548] Built Mathlib.Order.Directed
+✔ [500/548] Built Mathlib.Data.Multiset.Replicate
+✔ [501/548] Built Mathlib.Data.Fin.Rev
+✔ [502/550] Built Mathlib.Data.Finite.Defs
+✔ [503/552] Built Mathlib.Data.Finset.Empty
+✔ [504/573] Built Mathlib.Algebra.NeZero
+✔ [506/615] Built Mathlib.Data.List.Duplicate
+✔ [507/615] Built Mathlib.Order.Fin.Basic
+✔ [508/615] Built Mathlib.Data.Multiset.MapFold
+✔ [509/615] Built Mathlib.Data.List.TakeWhile
+✔ [510/615] Built Mathlib.Data.Finset.Attach
+✔ [511/615] Built Mathlib.Data.Multiset.Filter
+✔ [512/615] Built Mathlib.Data.Finset.Erase
+✔ [513/615] Built Mathlib.Data.Finset.Filter
+✔ [514/615] Built Mathlib.Data.Fin.Tuple.Basic
+✔ [515/615] Built Mathlib.Data.Multiset.UnionInter
+✔ [516/615] Built Mathlib.Data.List.OfFn
+✔ [517/615] Built Mathlib.Data.Fintype.Defs
+✔ [518/615] Built Mathlib.Data.Multiset.Range
+✔ [519/615] Built Mathlib.Data.Multiset.Dedup
+✔ [520/615] Built Mathlib.Data.List.FinRange
+✔ [521/615] Built Mathlib.Data.Fin.VecNotation
+✔ [522/615] Built Mathlib.Data.List.Sort
+✔ [523/615] Built Mathlib.Data.Finset.Dedup
+✔ [524/615] Built Mathlib.Data.Multiset.FinsetOps
+✔ [525/615] Built NineAxiomCore
+✔ [526/615] Built Mathlib.Data.List.NodupEquivFin
+✔ [527/615] Built RelationProjection
+✔ [528/615] Built Mathlib.Data.Finset.Lattice.Basic
+✔ [529/615] Built DeltaZeroSyntax
+✔ [530/615] Built Mathlib.Data.Finset.Insert
+✔ [531/615] Built TaggedRawMembership
+✔ [532/615] Built FiniteSupport
+⚠ [533/615] Built TagUniqueness
+warning: /workspace/work/bounded_zermelo-five-lock/TagUniqueness.lean:20:24: unused variable `H`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /workspace/work/bounded_zermelo-five-lock/TagUniqueness.lean:23:22: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [534/615] Built PrefixGraph
+✔ [535/615] Built FiniteFoundation
+✔ [536/615] Built TaggingGraph
+✔ [537/615] Built TypedComposition
+✔ [538/615] Built FoundationFreeCore
+✔ [539/615] Built Mathlib.Data.Finset.Lattice.Lemmas
+✔ [540/615] Built Mathlib.Data.Finset.Range
+✔ [541/615] Built Mathlib.Data.Finset.Disjoint
+✔ [542/615] Built FreshTag
+✔ [543/615] Built DepthBound
+✔ [544/615] Built FreshPrefixStep
+✔ [545/615] Built DiagonalFilter
+✔ [546/615] Built TypedRelationalImage
+✔ [547/615] Built FiniteTupleCoordinateLift
+✔ [548/615] Built TypedCompositionFiltered
+✔ [549/615] Built FoundationFreeDiagonal
+ℹ [550/615] Built FoundationFreeReverse
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeReverse.lean:301:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_implies_nine_axioms' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [551/615] Built FoundationFreeUnorderedProduct
+✔ [552/615] Built FreshSupportDisjoint
+✔ [553/615] Built Mathlib.Data.Finset.SDiff
+✔ [554/615] Built AtomicTruthFromRelations
+✔ [555/615] Built FoundationFreeRelationProjection
+✔ [556/615] Built FoundationFreeOverlapSelector
+✔ [557/615] Built FiniteTaggedDomains
+✔ [558/615] Built FoundationFreeFan
+⚠ [559/615] Built FreshTupleDisjoint
+warning: /workspace/work/bounded_zermelo-five-lock/FreshTupleDisjoint.lean:52:5: unused variable `hXW`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [560/615] Built FamilyMatchingEdges
+✔ [561/615] Built FoundationFreeFreshTag
+✔ [562/615] Built Mathlib.Data.Finset.Basic
+✔ [563/615] Built Mathlib.Data.Finset.Image
+⚠ [564/615] Built FiniteAssignmentFrame
+warning: /workspace/work/bounded_zermelo-five-lock/FiniteAssignmentFrame.lean:68:22: unused variable `hf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /workspace/work/bounded_zermelo-five-lock/FiniteAssignmentFrame.lean:69:5: unused variable `hs'`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [565/615] Built FamilyAtomicEdges
+✔ [566/615] Built FoundationFreeFiniteEnvelope
+✔ [567/615] Built FoundationFreeTaggedMatching
+✔ [568/615] Built Mathlib.Data.Finset.BooleanAlgebra
+✔ [569/615] Built Mathlib.Data.Fintype.OfMap
+✔ [570/615] Built Mathlib.Data.Finset.SymmDiff
+✔ [571/615] Built FiniteFrameDecoding
+✔ [572/615] Built FiniteAtomicTruth
+✔ [573/615] Built Mathlib.Data.Finset.Card
+⚠ [574/615] Built FoundationFreeFrameInfrastructure
+warning: /workspace/work/bounded_zermelo-five-lock/FoundationFreeFrameInfrastructure.lean:164:22: unused variable `hf`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /workspace/work/bounded_zermelo-five-lock/FoundationFreeFrameInfrastructure.lean:165:5: unused variable `hs'`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+✔ [575/615] Built FoundationFreeNoUniverseReduction
+✔ [576/615] Built FrameAtomicBridge
+✔ [577/615] Built FoundationFreeDepthBound
+✔ [578/615] Built Mathlib.Data.Fintype.Sets
+✔ [579/615] Built FoundationFreeTypedRelationalImage
+✔ [580/615] Built FoundationFreeUniversalBridge
+✔ [581/615] Built FoundationFreeTypedCompositionFiltered
+✔ [582/615] Built FiniteFrameAllAtomic
+✔ [583/615] Built Mathlib.Data.Fintype.Basic
+⚠ [584/615] Built FixedFrameCylindrification
+warning: /workspace/work/bounded_zermelo-five-lock/FixedFrameCylindrification.lean:94:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [585/615] Built Mathlib.Data.Fintype.Card
+✔ [586/615] Built UniformBoundedTruth
+✔ [587/615] Built FiniteFrameCoordinateImage
+✔ [588/615] Built Mathlib.Data.Fintype.EquivFin
+✔ [589/615] Built FoundationFreeInfiniteSupply
+✔ [590/615] Built BoundedSeparationFinalDraft
+ℹ [591/615] Built MainProof
+info: /workspace/work/bounded_zermelo-five-lock/MainProof.lean:25:0: 'NineAxiomBZ.nine_axioms_imply_delta_zero_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [592/615] Built BoundedZermeloReverse
+✔ [593/615] Built FoundationFreeNonPairWitness
+ℹ [594/615] Built EquivalenceMain
+info: /workspace/work/bounded_zermelo-five-lock/EquivalenceMain.lean:80:0: 'NineAxiomBZ.bounded_zermelo_iff_bzminus_plus_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [595/615] Built FoundationFreeFregeDoubleton
+ℹ [596/615] Built KernelAudit
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:3:0: NineAxiomBZ.nine_axioms_imply_delta_zero_separation.{u} {V : Type u} (B : NineAxiomBZ.Background V)
+  (H : NineAxiomBZ.NineAxioms B.mem) : NineAxiomBZ.BoundedSeparation B.mem
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:4:0: NineAxiomBZ.bounded_zermelo_implies_nine_axioms.{u} {V : Type u} (B : NineAxiomBZ.Background V)
+  (h : NineAxiomBZ.BoundedZermeloCore B) : NineAxiomBZ.NineAxioms B.mem
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:5:0: NineAxiomBZ.nine_axioms_imply_bounded_zermelo.{u} {V : Type u} (B : NineAxiomBZ.Background V)
+  (H : NineAxiomBZ.NineAxioms B.mem) : NineAxiomBZ.BoundedZermeloCore B
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:6:0: NineAxiomBZ.bounded_zermelo_iff_nine_axioms.{u} {V : Type u} (B : NineAxiomBZ.Background V) :
+  NineAxiomBZ.BoundedZermeloCore B ↔ NineAxiomBZ.HasNineAxioms B
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:7:0: NineAxiomBZ.bounded_zermelo_iff_bzminus_plus_nine.{u} {V : Type u} (B : NineAxiomBZ.Background V) :
+  NineAxiomBZ.BoundedZermeloCore B ↔ NineAxiomBZ.BoundedZermeloMinus B ∧ NineAxiomBZ.HasNineAxioms B
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:8:0: NineAxiomBZ.bounded_zermelo_iff_nine_with_extra.{u} {V : Type u} (B : NineAxiomBZ.Background V) (Extra : Prop) :
+  NineAxiomBZ.BoundedZermeloCore B ∧ Extra ↔ NineAxiomBZ.HasNineAxioms B ∧ Extra
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:10:0: 'NineAxiomBZ.nine_axioms_imply_delta_zero_separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:11:0: 'NineAxiomBZ.bounded_zermelo_implies_nine_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:12:0: 'NineAxiomBZ.nine_axioms_imply_bounded_zermelo' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:13:0: 'NineAxiomBZ.bounded_zermelo_iff_nine_axioms' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:14:0: 'NineAxiomBZ.bounded_zermelo_iff_bzminus_plus_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/KernelAudit.lean:15:0: 'NineAxiomBZ.bounded_zermelo_iff_nine_with_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [597/615] Built FoundationFreeFregeOne
+warning: /workspace/work/bounded_zermelo-five-lock/FoundationFreeFregeOne.lean:32:36: unused variable `H`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /workspace/work/bounded_zermelo-five-lock/FoundationFreeFregeOne.lean:80:5: unused variable `hb`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /workspace/work/bounded_zermelo-five-lock/FoundationFreeFregeOne.lean:81:5: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: /workspace/work/bounded_zermelo-five-lock/FoundationFreeFregeOne.lean:107:4: 'change (m t U ∧ ¬m t P2) ↔ _' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+✔ [598/615] Built FoundationFreeFlatTupleFilters
+✔ [599/615] Built FoundationFreeDiagonalFilter
+✔ [600/615] Built FoundationFreeRussellFresh
+✔ [601/615] Built FoundationFreeAtomicTruthFromRelations
+✔ [602/615] Built FoundationFreeAcyclicMarker
+✔ [603/615] Built FoundationFreeFiniteAssignmentFrame
+✔ [604/615] Built FoundationFreeTaggedTuple
+✔ [605/615] Built FoundationFreeFrameDecoding
+✔ [606/615] Built FoundationFreePrefixProjection
+✔ [607/615] Built FoundationFreeFrameMatching
+✔ [608/615] Built FoundationFreeTaggedRawMembership
+✔ [609/615] Built FoundationFreeFrameAtomicTruth
+⚠ [610/615] Built FoundationFreeFixedFrameCylindrification
+warning: /workspace/work/bounded_zermelo-five-lock/FoundationFreeFixedFrameCylindrification.lean:94:6: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [611/615] Built FoundationFreeUniformBoundedTruth
+✔ [612/615] Built FoundationFreeFrameCoordinateImage
+ℹ [613/615] Built FoundationFreeEquivalenceCandidate
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeEquivalenceCandidate.lean:255:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [614/615] Built FoundationFreeKernelAudit
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:14:0: NineAxiomBZ.NoFoundation.flat_assignment_frame_exists_nf.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) (E : V) (n : ℕ)
+  (D : Fin (n + 1) → V) (hDE : ∀ (i : Fin (n + 1)) (x : V), B.mem x (D i) → B.mem x E) :
+  ∃ F,
+    (∀ (t : V),
+        B.mem t F.sort ↔
+          (∀ (u : V), B.mem u t → ∃ i, B.mem u (F.tagSort i)) ∧
+            ∀ (i : Fin (n + 1)), ∃! u, B.mem u (F.tagSort i) ∧ B.mem u t) ∧
+      ∀ (i : Fin (n + 1)) (t u : V), F.projectionRel i t u ↔ B.mem u t
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:15:0: NineAxiomBZ.NoFoundation.bounded_envelope_with_roots_nf.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) (n : ℕ)
+  (φ : NineAxiomBZ.DeltaZero (n + 1)) (A : V) (params : Fin n → V) :
+  ∃ E,
+    (∀ (x : V), B.mem x A → B.mem x E) ∧
+      (∀ (i : Fin n), B.mem (params i) E) ∧
+        ∀ (x : V),
+          B.mem x A →
+            ((NineAxiomBZ.DeltaZero.holds B.mem φ fun i => Fin.cases x params i) ↔
+              NineAxiomBZ.DeltaZero.holdsIn B.mem E φ fun i => Fin.cases x params i)
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:16:0: NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) :
+  NineAxiomBZ.BoundedSeparation B.mem
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:17:0: NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) (H : NineAxiomBZ.NineAxioms B.mem) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:18:0: NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B ↔ Nonempty (NineAxiomBZ.NineAxioms B.mem)
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:19:0: NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation.{u} {V : Type u}
+  (B : NineAxiomBZ.NoFoundation.BackgroundNoFoundation V) :
+  NineAxiomBZ.NoFoundation.BoundedZermeloCore B ↔
+    NineAxiomBZ.NoFoundation.BZMinusNoFoundation B ∧ Nonempty (NineAxiomBZ.NineAxioms B.mem)
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:21:0: 'NineAxiomBZ.NoFoundation.flat_assignment_frame_exists_nf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:22:0: 'NineAxiomBZ.NoFoundation.bounded_envelope_with_roots_nf' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:23:0: 'NineAxiomBZ.NoFoundation.bounded_separation_from_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:24:0: 'NineAxiomBZ.NoFoundation.nine_axioms_imply_bounded_zermelo_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:25:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: /workspace/work/bounded_zermelo-five-lock/FoundationFreeKernelAudit.lean:26:0: 'NineAxiomBZ.NoFoundation.bounded_zermelo_iff_bzminus_plus_nine_no_foundation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully.
